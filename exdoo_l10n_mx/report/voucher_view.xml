@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openerp>
+    <data>
+
+        <!-- Define custom paper format -->
+        <record id="payment_paperformat" model="report.paperformat">
+            <field name="name">Payment report</field>
+            <field name="default" eval="True" />
+            <field name="format">Letter</field>
+            <field name="page_height">0</field>
+            <field name="page_width">0</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">10</field>
+            <field name="margin_bottom">15</field>
+            <field name="margin_left">0</field>
+            <field name="margin_right">0</field>
+            <field name="header_line" eval="False" />
+            <field name="header_spacing">5</field>
+            <field name="dpi">90</field>
+         </record>
+
+        <!-- Define report node, name must be: module_name.template_id-->
+       <!--  <report
+            id="custom_voucher_pdf"
+            model="account.payment"
+            string="Complemento Pagos CFDI"
+            report_type="qweb-pdf"
+            attachment="(object.state in ('posted')) and (object.sign) and (object.company_id.partner_id.vat + '_' + object.name + '.pdf')"
+            name="exdoo_l10n_mx.report_payment_pdf_doc"
+            file="exdoo_l10n_mx.report_payment_pdf_doc"
+            attachment_use="True"
+            menu="True"
+        />
+
+        <record id="custom_voucher_pdf" model="ir.actions.report">
+            <field name="paperformat_id" ref="exdoo_l10n_mx.payment_paperformat"/>
+        </record>
+ -->
+        <record id="custom_voucher_pdf" model="ir.actions.report">
+            <field name="name">Complemento Pagos CFDI</field>
+            <field name="model">account.payment</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">exdoo_l10n_mx.report_payment_pdf_doc</field>
+            <field name="report_file">exdoo_l10n_mx.report_payment_pdf_doc</field>
+            <field name="print_report_name">(object.company_id.vat + '_' + object.name + '.pdf')</field>
+            <field name="attachment">(object.state in ('posted')) and (object.sign) and (object.company_id.vat or '' + '_' + object.name or 'Pago' + '.pdf')</field>
+            <field name="binding_model_id" ref="model_account_payment"/>
+            <field name="binding_type">report</field>
+            <field name="paperformat_id" ref="exdoo_l10n_mx.payment_paperformat"/>
+        </record>
+
+    </data>
+</openerp>

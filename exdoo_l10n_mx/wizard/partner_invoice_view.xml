@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        
+        <record model="ir.ui.view" id="partner_invoice_wizard_form">
+            <field name="name">partner.invoice.wizard.form</field>
+            <field name="type">form</field>
+            <field name="model">partner.invoice.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Cliente a Facturar">
+                    <group>
+                        <group colspan="4" col="4">
+                            <group colspan="2" >
+                                <field name="invoice_id" invisible="1" colspan="4"/>
+                                <field name="ppd_method_payment" invisible="1" colspan="4"/>
+                                <field name="partner_id" colspan="2" options="{'no_create': True, 'no_open': True}"/>
+                                <field name="vat" colspan="2"/>
+                            </group>
+                            <group colspan="2" >
+                                <field name="pay_method_id" colspan="2" options="{'no_create': True, 'no_open': True}"/>
+                                <field name="pay_forma_id" colspan="2" readonly="ppd_method_payment == True" options="{'no_create': True, 'no_open': True}"/>
+                                <field name="allowed_uso_cfdi_partner_ids" invisible="1"/>
+                                <field name="partner_reg_fis_id" invisible="1" options="{'no_create': True}"/>
+                                <field name="uso_cfdi_id" colspan="2" options="{'no_create': True, 'no_open': True}"/>
+                                <field name="uso_cfdi_ids" colspan="2" options="{'no_create': True, 'no_open': True}" widget="many2many_tags" invisible="1"/>
+                            </group>
+                        </group>
+                        <group string="Dirección" colspan="4" col="4">
+                            <group colspan="2" >
+                                <field name="street" colspan="2"/>
+                                <field name="l10n_mx_street3" colspan="2"/>
+                                <field name="l10n_mx_street4" colspan="2"/>
+                                <field name="zip" colspan="2"/>
+                                <field name="email" colspan="2"/>
+                            </group>
+                            <group colspan="2" >
+                                <field name="street2" colspan="2"/>
+                                <field name="city" colspan="2"/>
+                                <field name="state_id" colspan="2" options="{'no_create': True}"/>
+                                <field name="country_id" colspan="2" options="{'no_create': True}"/>
+                                <field name="sign" invisible="1"/>
+                            </group>
+                        </group>
+                    </group>
+                    <group string="Régimen fiscal" invisible="show_reg_fis == False" name="reg_fis_group">
+                        <field name="reg_fis_id" colspan="2" required="1" options="{'no_create': True, 'no_open': True}"/>
+                        <field name="show_reg_fis" colspan="2" invisible="1"/>
+                    </group>
+                    <footer>
+                        <button name="create_cfdi" string="Crear CFDI" type="object" class="oe_highlight" invisible="'sign' == True"/> 
+                        <button special="cancel" string="Cerrar" class="oe_link"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="sign_warning_wizard_form">
+            <field name="name">sign.warning.wizard.form</field>
+            <field name="type">form</field>
+            <field name="model">sign.warning.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Aviso">
+                    <group>
+                        <field name="description" nolable="1"/>
+                    </group>
+                    <footer>
+                        <button name="action_continue" string="Continuar" type="object" class="oe_highlight" />
+                        <button special="cancel" string="Cerrar" class="oe_link"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+        
+    </data>
+</openerp>

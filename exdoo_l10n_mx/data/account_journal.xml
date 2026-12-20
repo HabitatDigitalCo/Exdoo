@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<odoo>
+
+    <record id="secuence_account_journal_advanced" model="ir.sequence">
+        <field name="name">Secuencia de anticipos</field>
+        <field name="implementation">no_gap</field>
+        <field name="prefix">ANT</field>
+        <field name="padding">5</field>
+        <field name="code">advance.invoice</field>
+    </record>
+
+    <record id="account_journal_advanced" model="account.journal">
+        <field name="name">Diario de anticipos</field>
+        <field name="type">sale</field>
+        <field name="code">ANT</field>
+        <field name="invoice_reference_type">invoice</field>
+        <field name="invoice_reference_model">odoo</field>
+        <field name="type_acce">adv</field>
+    </record>
+
+</odoo>

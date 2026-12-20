@@ -1,0 +1,201 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+
+        <record model="ir.ui.view" id="res_config_settings_view_form_experts">
+            <field name="name">res.settings.experts</field>
+            <field name="model">res.config.settings</field>
+            <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+            <field name="arch" type="xml">
+            <data>
+                <xpath expr="//block[@id='invoicing_settings']" position="after">
+                    <h2>Configuración de timbrado CFDI</h2>
+                    <div class="row mt16 o_settings_container" id="invoice_advanced_settings" >
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="demo"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="demo"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="update_partner"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="update_partner"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="select_reg_fis"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="select_reg_fis"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="add_discount_in_xml"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="add_discount_in_xml"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="company_border_stimulus"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="company_border_stimulus"/>
+                            </div>
+                            <div class="mt16" invisible="company_border_stimulus == False">
+                                <div class="o_setting_right_pane">
+                                    <label for="sale_tax_border_stimulus"/>
+                                    <field name="sale_tax_border_stimulus"/>
+                                </div>
+                                <div class="o_setting_right_pane">
+                                    <label for="purchase_tax_border_stimulus"/>
+                                    <field name="purchase_tax_border_stimulus"/>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane"/>
+                            <div class="o_setting_right_pane">
+                                <label for="time_zone"/>
+                                <field name="time_zone"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="sign_inv_out_time"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="sign_inv_out_time"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane"/>
+                            <div class="o_setting_right_pane">
+                                <label for="email_date_due_csd"/>
+                                <field name="email_date_due_csd"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="mt16">
+                                <label for="certificate_ids"/>
+                                <field name="certificate_ids">
+                                    <form string="Certificados">
+                                        <group>
+                                            <group string="Certificados SAT o CSD" >
+                                                <field name="certificate_file" />
+                                                <field name="certificate_key_file"/>
+                                                <field name="certificate_password" password="True"/>
+                                            </group>
+                                            <group string="Informacion General">
+                                                <field name="serial_number"/>
+                                                <field name="date_start"/>
+                                                <field name="date_end"/>
+                                            </group>
+                                            <group string="Certificados PEM" invisible="1">
+                                                <field name="certificate_file_pem" />
+                                                <field name="certificate_key_file_pem" />
+                                            </group>
+                                            <group string="Informacion  Extra" invisible="1">
+                                                <field name="fname_xslt"/>
+                                                <field name="company_id" widget="selection" groups="base.group_multi_company"/>
+                                                <field name="active"/>
+                                            </group>
+                                        </group>
+                                    </form>
+                                </field>
+                            </div>
+                        </div>
+                    </div>
+                    <h2>Anticipos</h2>
+                    <div class="row mt16 o_settings_container" id="invoice_advanced_settings" >
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane"/>
+                            <div class="o_setting_right_pane">
+                                <label for="account_customer_bridge_advanced_id"/>
+                                <field name="account_customer_bridge_advanced_id"/>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <h2>Formato de factura en PDF</h2>
+                    <div class="row mt16 o_settings_container" id="pdf_report_settings" >
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="print_narration"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="print_narration"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="print_line_notes"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="print_line_notes"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="show_date_due"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="show_date_due"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="tax_invoice_advanced"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="tax_invoice_advanced"/>
+                            </div>
+                            <div class="mt16" invisible="tax_invoice_advanced == False">
+                                <div class="o_setting_right_pane">
+                                    <label for="tax_invoice_advanced_id"/>
+                                    <field name="tax_invoice_advanced_id"/>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="show_brand"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="show_brand"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="mt16">
+                                <label for="company_bank_text"/>
+                                <field name="company_bank_text"/>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" >
+                            <div class="o_setting_left_pane">
+                                <field name="promisory"/>
+                            </div>
+                            <div class="o_setting_right_pane">
+                                <label for="promisory"/>
+                            </div>
+                            <div class="mt16" invisible="promisory == False">
+                                <label for="promisory_text"/>
+                                <field name="promisory_text"/>
+                            </div>
+                        </div>
+                    </div>
+                </xpath>
+            </data>
+            </field>
+        </record>
+
+    </data>
+</openerp>

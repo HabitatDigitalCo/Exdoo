@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+    
+        <record id="601" model="res.reg.fiscal">
+            <field name="name">601</field>
+            <field name="description">General de Ley Personas Morales</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="603" model="res.reg.fiscal">
+            <field name="name">603</field>
+            <field name="description">Personas Morales con Fines no Lucrativos</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="605" model="res.reg.fiscal">
+            <field name="name">605</field>
+            <field name="description">Sueldos y Salarios e Ingresos Asimilados a Salarios</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="606" model="res.reg.fiscal">
+            <field name="name">606</field>
+            <field name="description">Arrendamiento</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="608" model="res.reg.fiscal">
+            <field name="name">608</field>
+            <field name="description">Demás ingresos</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="609" model="res.reg.fiscal">
+            <field name="name">609</field>
+            <field name="description">Consolidación</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="610" model="res.reg.fiscal">
+            <field name="name">610</field>
+            <field name="description">Residentes en el Extranjero sin Establecimiento Permanente en México</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="611" model="res.reg.fiscal">
+            <field name="name">611</field>
+            <field name="description">Ingresos por Dividendos (socios y accionistas)</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="612" model="res.reg.fiscal">
+            <field name="name">612</field>
+            <field name="description">Personas Físicas con Actividades Empresariales y Profesionales</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="614" model="res.reg.fiscal">
+            <field name="name">614</field>
+            <field name="description">Ingresos por intereses</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="616" model="res.reg.fiscal">
+            <field name="name">616</field>
+            <field name="description">Sin obligaciones fiscales</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="620" model="res.reg.fiscal">
+            <field name="name">620</field>
+            <field name="description">Sociedades Cooperativas de Producción que optan por diferir sus ingresos</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="621" model="res.reg.fiscal">
+            <field name="name">621</field>
+            <field name="description">Incorporación Fiscal</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="622" model="res.reg.fiscal">
+            <field name="name">622</field>
+            <field name="description">Actividades Agrícolas Ganaderas Silvícolas y Pesqueras</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="623" model="res.reg.fiscal">
+            <field name="name">623</field>
+            <field name="description">Opcional para Grupos de Sociedades</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="624" model="res.reg.fiscal">
+            <field name="name">624</field>
+            <field name="description">Coordinados</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="628" model="res.reg.fiscal">
+            <field name="name">628</field>
+            <field name="description">Hidrocarburos</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2020-01-01</field>
+        </record>
+    
+        <record id="607" model="res.reg.fiscal">
+            <field name="name">607</field>
+            <field name="description">Régimen de Enajenación o Adquisición de Bienes</field>
+            <field name="fisica">0</field>
+            <field name="moral">1</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="629" model="res.reg.fiscal">
+            <field name="name">629</field>
+            <field name="description">De los Regímenes Fiscales Preferentes y de las Empresas Multinacionales</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2020-01-01</field>
+        </record>
+    
+        <record id="630" model="res.reg.fiscal">
+            <field name="name">630</field>
+            <field name="description">Enajenación de acciones en bolsa de valores</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2020-01-01</field>
+        </record>
+    
+        <record id="615" model="res.reg.fiscal">
+            <field name="name">615</field>
+            <field name="description">Régimen de los ingresos por obtención de premios</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2016-11-12</field>
+        </record>
+    
+        <record id="625" model="res.reg.fiscal">
+            <field name="name">625</field>
+            <field name="description">Régimen de las Actividades Empresariales con ingresos a través de Plataformas Tecnológicas</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2020-06-01</field>
+        </record>
+
+        <record id="626" model="res.reg.fiscal">
+            <field name="name">626</field>
+            <field name="description">Régimen Simplificado de Confianza</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2020-06-01</field>
+        </record>
+    
+    </data>
+</odoo>

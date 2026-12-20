@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data noupdate="1">
+        <record id="clave_prod_activity" model="clave.prod.uom">
+            <field name="name">Actividad</field>
+            <field name="clave">ACT</field>
+            <field name="date">2017-01-01</field>
+            <field name="description">Unidad de recuento para definir el número de actividades (actividad: una unidad de trabajo o acción).</field>
+        </record>
+
+        <record id="product_uom_activity" model="uom.uom">
+            <field name="name">Actividad</field>
+            <field name="relative_factor" eval="1"/>
+            <field name="claveuni_id" ref="clave_prod_activity"/>
+        </record>
+    </data>
+</openerp>

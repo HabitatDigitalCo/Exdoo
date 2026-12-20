@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<odoo>
+
+    <data>
+        <record id="account.mail_template_data_payment_receipt" model="mail.template">
+            <field name="name" ref="exdoo_l10n_mx.custom_voucher_pdf"/>
+        </record>
+    </data>
+
+</odoo>

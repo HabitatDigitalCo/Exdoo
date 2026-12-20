@@ -1,0 +1,1569 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* exdoo_l10n_mx
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 8.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-07-11 14:45+0000\n"
+"PO-Revision-Date: 2017-07-11 21:19-0500\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_MX\n"
+"X-Generator: Poedit 2.0.2\n"
+
+#. module: exdoo_l10n_mx
+#: view:website:report.style
+msgid ""
+".header_{\n"
+"                        background-color: #FFFFFF;\n"
+"                        height: 110px;\n"
+"                        width: 100%;\n"
+"                        position: absolute;\n"
+"                        top: 0px;\n"
+"                        left: 0px;                       \n"
+"                        border-bottom: 2px solid grey;\n"
+"                    }\n"
+"                    .footer_{\n"
+"                        background-color: #FFFFFF;\n"
+"                        height: 60px;\n"
+"                        width: 100%;\n"
+"                        position: absolute;\n"
+"                        left: 0px;\n"
+"                        color: #ffffff;\n"
+"                        border-top: 2px solid grey;\n"
+"                    }\n"
+"                    \n"
+"                    .address {\n"
+"                        color: black;\n"
+"                        font-size: 12px;\n"
+"                        float: right;\n"
+"                        width: 45%;\n"
+"                        text-align: right;\n"
+"                        margin-right: 5%;\n"
+"                        margin-top: 1px;\n"
+"                    }                                      \n"
+"                    .text_header {\n"
+"                        color: grey;\n"
+"                        font-size: 12px;\n"
+"                        float: right;\n"
+"                        width: 35%;\n"
+"                        text-align: right;\n"
+"                        margin-right: 5%;                       \n"
+"                    }\n"
+"                    .txt_web {                       \n"
+"                        width: 50%;\n"
+"                        float: left;\n"
+"                        color: grey;\n"
+"                        font-size: 11px;\n"
+"                        margin-left: 10px;\n"
+"                        margin-top: 20px;\n"
+"                        text-align: center;\n"
+"                    }\n"
+"                    .txt_email {\n"
+"                        color: grey;\n"
+"                        font-size: 12px;\n"
+"                        float: right;\n"
+"                        width: 30%;\n"
+"                        text-align: center;\n"
+"                        margin-top: 20px;                                                                       \n"
+"                    }\n"
+"                    .pagination {\n"
+"                        color: grey;\n"
+"                        font-size: 11px;\n"
+"                        width: 35%;\n"
+"                        float: left;\n"
+"                        text-align: right;                       \n"
+"                    }\n"
+"                    .logo{\n"
+"                        float: left;\n"
+"                        width: 25%;\n"
+"                        height: 50px;\n"
+"                        margin-left: 30px;\n"
+"                        margin-top: 10px;\n"
+"                    }              \n"
+"                    #emisor {\n"
+"                        font-size: 10px;\n"
+"                        width: 45%;\n"
+"                        float: left;\n"
+"                        overflow: auto;\n"
+"                        margin-left: 20px;\n"
+"                        margin-top: 10px;\n"
+"                    }\n"
+"                    #receptor {\n"
+"                        font-size: 10px;\n"
+"                        width: 45%;\n"
+"                        float: right;\n"
+"                        overflow: auto;\n"
+"                        margin-right: 20px;\n"
+"                        margin-top: 10px;\n"
+"                    }\n"
+"                    #headers-inv {\n"
+"                        font-size: 12px;\n"
+"                        width: 95%;\n"
+"                        float: left;\n"
+"                        background-color: #F5F5F5;\n"
+"                        margin-top: 20px;\n"
+"                        margin-bottom: 10px;\n"
+"                        margin-left: 20px;\n"
+"                        border-bottom: 1px solid gray;\n"
+"                    }\n"
+"                    .line_inv {\n"
+"                        float: left;\n"
+"                        width: 95%;\n"
+"                        overflow: auto;\n"
+"                        margin-bottom: 5px;\n"
+"                        border-bottom: 1px dotted gray;\n"
+"                        font-size: 10px;\n"
+"                        color: #1a1a1a;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                    .txt_white {\n"
+"                        color: white;\n"
+"                    }                   \n"
+"                    .text_white {\n"
+"                        color: white;\n"
+"                    }                    \n"
+"                    #folio {\n"
+"                        font-size: 12px;\n"
+"                        width: 45%;\n"
+"                        float: left;\n"
+"                        overflow: auto;\n"
+"                        background-color: #F5F5F5;\n"
+"                        text-align: left;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                    #sat{\n"
+"                        font-size: 10px;\n"
+"                        width: 95%;\n"
+"                        clear: left;\n"
+"                        float: left;\n"
+"                        margin-top: 10px;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                   \n"
+"                    #promissory-inv {\n"
+"                        width: 60%;\n"
+"                        margin-left: 20px;                       \n"
+"                        margin-top: 10px;                       \n"
+"                        font-size: 8px;                       \n"
+"                        float: left;\n"
+"                        text-align: justify;                     \n"
+"                    }\n"
+"                    #sign\n"
+"                    {\n"
+"                        width: 35%;                       \n"
+"                        font-size: 11px;                                \n"
+"                        float: left;\n"
+"                        text-align: center;\n"
+"                        margin-top: 30px;     \n"
+"                        margin-left: 10px;                            \n"
+"                    }\n"
+"                    #data-sat{\n"
+"                        font-size: 9px;\n"
+"                        width: 95%;\n"
+"                        float: left;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                    #sellos {\n"
+"                        font-size: 8px;\n"
+"                        width: 95%;\n"
+"                        float: left;\n"
+"                        overflow: auto;\n"
+"                        margin-left: 20px;\n"
+"                        margin-top: 5px;\n"
+"                        text-align: left;\n"
+"                    }"
+msgstr ""
+".header_{\n"
+"                        background-color: #FFFFFF;\n"
+"                        height: 110px;\n"
+"                        width: 100%;\n"
+"                        position: absolute;\n"
+"                        top: 0px;\n"
+"                        left: 0px;                       \n"
+"                        border-bottom: 2px solid grey;\n"
+"                    }\n"
+"                    .footer_{\n"
+"                        background-color: #FFFFFF;\n"
+"                        height: 60px;\n"
+"                        width: 100%;\n"
+"                        position: absolute;\n"
+"                        left: 0px;\n"
+"                        color: #ffffff;\n"
+"                        border-top: 2px solid grey;\n"
+"                    }\n"
+"                    \n"
+"                    .address {\n"
+"                        color: black;\n"
+"                        font-size: 12px;\n"
+"                        float: right;\n"
+"                        width: 45%;\n"
+"                        text-align: right;\n"
+"                        margin-right: 5%;\n"
+"                        margin-top: 1px;\n"
+"                    }                                      \n"
+"                    .text_header {\n"
+"                        color: grey;\n"
+"                        font-size: 12px;\n"
+"                        float: right;\n"
+"                        width: 35%;\n"
+"                        text-align: right;\n"
+"                        margin-right: 5%;                       \n"
+"                    }\n"
+"                    .txt_web {                       \n"
+"                        width: 50%;\n"
+"                        float: left;\n"
+"                        color: grey;\n"
+"                        font-size: 11px;\n"
+"                        margin-left: 10px;\n"
+"                        margin-top: 20px;\n"
+"                        text-align: center;\n"
+"                    }\n"
+"                    .txt_email {\n"
+"                        color: grey;\n"
+"                        font-size: 12px;\n"
+"                        float: right;\n"
+"                        width: 30%;\n"
+"                        text-align: center;\n"
+"                        margin-top: 20px;                                                                       \n"
+"                    }\n"
+"                    .pagination {\n"
+"                        color: grey;\n"
+"                        font-size: 11px;\n"
+"                        width: 35%;\n"
+"                        float: left;\n"
+"                        text-align: right;                       \n"
+"                    }\n"
+"                    .logo{\n"
+"                        float: left;\n"
+"                        width: 25%;\n"
+"                        height: 50px;\n"
+"                        margin-left: 30px;\n"
+"                        margin-top: 10px;\n"
+"                    }              \n"
+"                    #emisor {\n"
+"                        font-size: 10px;\n"
+"                        width: 45%;\n"
+"                        float: left;\n"
+"                        overflow: auto;\n"
+"                        margin-left: 20px;\n"
+"                        margin-top: 10px;\n"
+"                    }\n"
+"                    #receptor {\n"
+"                        font-size: 10px;\n"
+"                        width: 45%;\n"
+"                        float: right;\n"
+"                        overflow: auto;\n"
+"                        margin-right: 20px;\n"
+"                        margin-top: 10px;\n"
+"                    }\n"
+"                    #headers-inv {\n"
+"                        font-size: 12px;\n"
+"                        width: 95%;\n"
+"                        float: left;\n"
+"                        background-color: #F5F5F5;\n"
+"                        margin-top: 20px;\n"
+"                        margin-bottom: 10px;\n"
+"                        margin-left: 20px;\n"
+"                        border-bottom: 1px solid gray;\n"
+"                    }\n"
+"                    .line_inv {\n"
+"                        float: left;\n"
+"                        width: 95%;\n"
+"                        overflow: auto;\n"
+"                        margin-bottom: 5px;\n"
+"                        border-bottom: 1px dotted gray;\n"
+"                        font-size: 10px;\n"
+"                        color: #1a1a1a;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                    .txt_white {\n"
+"                        color: white;\n"
+"                    }                   \n"
+"                    .text_white {\n"
+"                        color: white;\n"
+"                    }                    \n"
+"                    #folio {\n"
+"                        font-size: 12px;\n"
+"                        width: 45%;\n"
+"                        float: left;\n"
+"                        overflow: auto;\n"
+"                        background-color: #F5F5F5;\n"
+"                        text-align: left;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                    #sat{\n"
+"                        font-size: 10px;\n"
+"                        width: 95%;\n"
+"                        clear: left;\n"
+"                        float: left;\n"
+"                        margin-top: 10px;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                   \n"
+"                    #promissory-inv {\n"
+"                        width: 60%;\n"
+"                        margin-left: 20px;                       \n"
+"                        margin-top: 10px;                       \n"
+"                        font-size: 8px;                       \n"
+"                        float: left;\n"
+"                        text-align: justify;                     \n"
+"                    }\n"
+"                    #sign\n"
+"                    {\n"
+"                        width: 35%;                       \n"
+"                        font-size: 11px;                                \n"
+"                        float: left;\n"
+"                        text-align: center;\n"
+"                        margin-top: 30px;     \n"
+"                        margin-left: 10px;                            \n"
+"                    }\n"
+"                    #data-sat{\n"
+"                        font-size: 9px;\n"
+"                        width: 95%;\n"
+"                        float: left;\n"
+"                        margin-left: 20px;\n"
+"                    }\n"
+"                    #sellos {\n"
+"                        font-size: 8px;\n"
+"                        width: 95%;\n"
+"                        float: left;\n"
+"                        overflow: auto;\n"
+"                        margin-left: 20px;\n"
+"                        margin-top: 5px;\n"
+"                        text-align: left;\n"
+"                    }"
+
+#. module: exdoo_l10n_mx
+#: selection:account.tax,code_sat:0
+msgid "001"
+msgstr "001"
+
+#. module: exdoo_l10n_mx
+#: selection:account.tax,code_sat:0
+msgid "002"
+msgstr "002"
+
+#. module: exdoo_l10n_mx
+#: selection:account.tax,code_sat:0
+msgid "003"
+msgstr "003"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,active:0
+msgid "Active"
+msgstr "Active"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,active:0
+msgid "Activo"
+msgstr "Activo"
+
+#. module: exdoo_l10n_mx
+#: field:res.forma.pago,bancarizado:0
+msgid "Bancarizado"
+msgstr "Bancarizado"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Banco:"
+msgstr "Banco:"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,zip:0
+msgid "C.P"
+msgstr "C.P"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+#: view:website:report.external_layout_header
+msgid "C.P."
+msgstr "C.P."
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "CANTIDAD"
+msgstr "CANTIDAD"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,fiscal:0
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_res_partner_account
+msgid "CFDI"
+msgstr "CFDI"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,cfdi_fecha_cancelacion:0
+msgid "CFDI Fecha cancelación"
+msgstr "CFDI Fecha cancelación"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,invoice_rel_id:0
+msgid "CFDI relacionado"
+msgstr "CFDI relacionado"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "CLABE:"
+msgstr "CLABE:"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,cfdi_cadena_original:0
+msgid "Cadena original"
+msgstr "Cadena original"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Cadena original:"
+msgstr "Cadena original:"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,street:0
+msgid "Calle"
+msgstr "Calle"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:188
+#, python-format
+msgid "Calle..."
+msgstr "Calle..."
+
+#. module: exdoo_l10n_mx
+#: selection:params.pac,method_type:0
+#: view:partner.invoice.wizard:exdoo_l10n_mx.partner_invoice_wizard_form
+msgid "Cancelar"
+msgstr "Cancelar"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Certificado SAT"
+msgstr "Certificado SAT"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Certificado del emisor"
+msgstr "Certificado del emisor"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.view_res_company_form_inh_l10n_mx_facturae
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_form
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_search
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_tree
+msgid "Certificados"
+msgstr "Certificados"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.view_res_company_form_inh_l10n_mx_facturae
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_form
+msgid "Certificados (Original)"
+msgstr "Certificados (Original)"
+
+#. module: exdoo_l10n_mx
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_res_company_facturae_certificate_tree
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_res_company_facturae_certificate
+msgid "Certificados FacturaE"
+msgstr "Certificados CSD"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.view_res_company_form_inh_l10n_mx_facturae
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_form
+msgid "Certificados PEM (Transformed)"
+msgstr "Certificados PEM (Transformed)"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.view_res_company_form_inh_l10n_mx_facturae
+msgid "Certificados SAT"
+msgstr "Certificados SAT"
+
+#. module: exdoo_l10n_mx
+#: field:res.company,certificate_id:0
+msgid "Certificate Current"
+msgstr "Certificate Current"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,certificate_file:0
+msgid "Certificate File"
+msgstr "Certificate File"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,certificate_file_pem:0
+msgid "Certificate File PEM"
+msgstr "Certificate File PEM"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,certificate_key_file:0
+msgid "Certificate Key File"
+msgstr "Certificate Key File"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,certificate_key_file_pem:0
+msgid "Certificate Key File PEM"
+msgstr "Certificate Key File PEM"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,certificate_password:0
+msgid "Certificate Password"
+msgstr "Certificate Password"
+
+#. module: exdoo_l10n_mx
+#: field:res.company,certificate_ids:0
+msgid "Certificates"
+msgstr "Certificates"
+
+#. module: exdoo_l10n_mx
+#: help:res.company,certificate_ids:0
+msgid "Certificates configurated in                                            this company"
+msgstr "Certificates configurated in                                            this company"
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_account_change_currency
+msgid "Change Currency"
+msgstr "Cambiar moneda"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,city:0
+msgid "Ciudad"
+msgstr "Ciudad"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:195
+#, python-format
+msgid "Ciudad..."
+msgstr "Ciudad..."
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.uom,clave:0
+msgid "Clave"
+msgstr "Clave"
+
+#. module: exdoo_l10n_mx
+#: view:clave.prod.serv:exdoo_l10n_mx.view_clave_product_serv_search
+msgid "Clave Productos SAT"
+msgstr "Clave Productos SAT"
+
+#. module: exdoo_l10n_mx
+#: view:clave.prod.uom:exdoo_l10n_mx.view_clave_product_uom_form
+#: view:clave.prod.uom:exdoo_l10n_mx.view_clave_product_uom_tree
+msgid "Clave Unidad de Medida"
+msgstr "Clave Unidad de Medida"
+
+#. module: exdoo_l10n_mx
+#: view:clave.prod.uom:exdoo_l10n_mx.view_clave_product_uom_search
+msgid "Clave Unidades"
+msgstr "Clave Unidades"
+
+#. module: exdoo_l10n_mx
+#: view:clave.prod.serv:exdoo_l10n_mx.view_clave_product_serv_form
+#: view:clave.prod.serv:exdoo_l10n_mx.view_clave_product_serv_tree
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_clave_prod_serv_tree
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_product_serv
+msgid "Clave producto SAT"
+msgstr "Clave producto SAT"
+
+#. module: exdoo_l10n_mx
+#: field:product.product,claveserv_id:0
+msgid "ClaveProdServ SAT"
+msgstr "ClaveProdServ SAT"
+
+#. module: exdoo_l10n_mx
+#: field:product.uom,claveuni_id:0
+msgid "ClaveUnidad SAT"
+msgstr "ClaveUnidad SAT"
+
+#. module: exdoo_l10n_mx
+#: view:clave.prod.serv:exdoo_l10n_mx.view_clave_product_serv_form
+msgid "Claves producto SAT"
+msgstr "Claves producto SAT"
+
+#. module: exdoo_l10n_mx
+#: view:clave.prod.uom:exdoo_l10n_mx.view_clave_product_uom_form
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_clave_prod_uom_tree
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_product_clave_uom
+msgid "Claves unidad de medida"
+msgstr "Claves unidad de medida"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,partner_id:0
+msgid "Cliente"
+msgstr "Cliente"
+
+#. module: exdoo_l10n_mx
+#: view:partner.invoice.wizard:exdoo_l10n_mx.partner_invoice_wizard_form
+msgid "Cliente a Facturar"
+msgstr "Cliente a Facturar"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:208
+#, python-format
+msgid "Cliente no tiene UsoCFDI !"
+msgstr "Cliente no tiene UsoCFDI !"
+
+#. module: exdoo_l10n_mx
+#: field:res.forma.pago,name:0 field:res.met.pago,name:0
+#: field:res.reg.fiscal,name:0 field:res.uso.cfdi,name:0
+msgid "Codigo"
+msgstr "Codigo"
+
+#. module: exdoo_l10n_mx
+#: field:account.tax,code_sat:0
+msgid "Codigo SAT"
+msgstr "Codigo SAT"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,street2:0
+#: view:website:report.external_layout_header
+msgid "Colonia"
+msgstr "Colonia"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:189
+#, python-format
+msgid "Colonia..."
+msgstr "Colonia..."
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: exdoo_l10n_mx
+#: view:params.pac:exdoo_l10n_mx.view_params_pac_search
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_search
+#: field:res.company.facturae.certificate,company_id:0
+msgid "Company"
+msgstr "Company"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,company_id:0
+msgid "Company where you add this certificate"
+msgstr "Company where you add this certificate"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,company_id:0
+msgid "Companñia"
+msgstr "Companñia"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,company_emitter_id:0
+msgid "Compañia Emisora"
+msgstr "Compañia Emisora"
+
+#. module: exdoo_l10n_mx
+#: field:account.journal,company2_id:0
+msgid "Compañía Emisora"
+msgstr "Compañía Emisora"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:153
+#, python-format
+msgid "Connection lost,                                 verify your internet conection or verify your PAC"
+msgstr "Connection lost,                                 verify your internet conection or verify your PAC"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,password:0
+msgid "Contraseña"
+msgstr "Contraseña"
+
+#. module: exdoo_l10n_mx
+#: view:account.invoice:exdoo_l10n_mx.account_invoice_33_form_inh
+#: view:partner.invoice.wizard:exdoo_l10n_mx.partner_invoice_wizard_form
+msgid "Crear CFDI"
+msgstr "Crear CFDI"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,create_uid:0 field:clave.prod.uom,create_uid:0
+#: field:params.pac,create_uid:0 field:partner.invoice.wizard,create_uid:0
+#: field:res.company.facturae.certificate,create_uid:0
+#: field:res.forma.pago,create_uid:0 field:res.met.pago,create_uid:0
+#: field:res.reg.fiscal,create_uid:0 field:res.uso.cfdi,create_uid:0
+msgid "Created by"
+msgstr "Created by"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,create_date:0 field:clave.prod.uom,create_date:0
+#: field:params.pac,create_date:0 field:partner.invoice.wizard,create_date:0
+#: field:res.company.facturae.certificate,create_date:0
+#: field:res.forma.pago,create_date:0 field:res.met.pago,create_date:0
+#: field:res.reg.fiscal,create_date:0 field:res.uso.cfdi,create_date:0
+msgid "Created on"
+msgstr "Created on"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Cuenta bancaria"
+msgstr "Cuenta bancaria"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Cuenta:"
+msgstr "Cuenta:"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Cuentas para depósito:"
+msgstr "Cuentas para depósito:"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/wizard/account_change_currency.py:69
+#: code:addons/exdoo_l10n_mx/wizard/account_change_currency.py:75
+#, python-format
+msgid "Current currency is not configured properly."
+msgstr "Current currency is not configured properly."
+
+#. module: exdoo_l10n_mx
+#: field:product.product,taxes_id:0
+msgid "Customer Taxes"
+msgstr "Customer Taxes"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "CÓDIGO"
+msgstr "CÓDIGO"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "DESCRIPCIÓN"
+msgstr "DESCRIPCIÓN"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,date_end:0
+msgid "Date End"
+msgstr "Date End"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,date_start:0
+msgid "Date Start"
+msgstr "Date Start"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,date_end:0
+msgid "Date end of             validity of the certificate"
+msgstr "Date end of             validity of the certificate"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,date_start:0
+msgid "Date start the certificate before the SAT"
+msgstr "Date start the certificate before the SAT"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,date_type:0
+msgid "Date type"
+msgstr "Date type"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,demo:0
+msgid "Demo"
+msgstr "Demo"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,description:0 field:clave.prod.uom,description:0
+#: field:res.forma.pago,description:0 field:res.met.pago,description:0
+#: field:res.reg.fiscal,description:0 field:res.uso.cfdi,description:0
+msgid "Descripcion"
+msgstr "Descripcion"
+
+#. module: exdoo_l10n_mx
+#: field:account.journal,fiscal:0
+msgid "Diario CFDI"
+msgstr "Diario CFDI"
+
+#. module: exdoo_l10n_mx
+#: view:partner.invoice.wizard:exdoo_l10n_mx.partner_invoice_wizard_form
+msgid "Dirección"
+msgstr "Dirección"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,address_issued_id:0
+#: field:account.journal,address_invoice_company_id:0
+msgid "Dirección de Factura"
+msgstr "Dirección de Factura"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,display_name:0 field:clave.prod.uom,display_name:0
+#: field:facturae.certificate.library,display_name:0
+#: field:params.pac,display_name:0 field:partner.invoice.wizard,display_name:0
+#: field:report.exdoo_l10n_mx.invoice_pdf,display_name:0
+#: field:res.company.facturae.certificate,display_name:0
+#: field:res.forma.pago,display_name:0 field:res.met.pago,display_name:0
+#: field:res.reg.fiscal,display_name:0 field:res.uso.cfdi,display_name:0
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: exdoo_l10n_mx
+#: sql_constraint:res.forma.pago:0
+msgid "El codigfo debe ser unico"
+msgstr "El codigfo debe ser unico"
+
+#. module: exdoo_l10n_mx
+#: sql_constraint:res.met.pago:0
+msgid "El codigo debe ser unica"
+msgstr "El codigo debe ser unica"
+
+#. module: exdoo_l10n_mx
+#: sql_constraint:res.reg.fiscal:0
+msgid "El codigo debe ser unico"
+msgstr "El codigo debe ser unico"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:212
+#, python-format
+msgid "El diario de facturación no tiene seleccionada la compañía emisora!"
+msgstr "El diario de facturación no tiene seleccionada la compañía emisora!"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:214
+#, python-format
+msgid "El diario de facturación no tiene selecionada la dirección de facturación!"
+msgstr "El diario de facturación no tiene selecionada la dirección de facturación!"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,email:0
+msgid "Email"
+msgstr "Email"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:206
+#, python-format
+msgid "Emisor no tiene Regimen Fiscal !"
+msgstr "Emisor no tiene Regimen Fiscal !"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Emisor:"
+msgstr "Emisor:"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:210
+#, python-format
+msgid "Empresa no tiene Regimen Fiscal !"
+msgstr "Empresa no tiene Regimen Fiscal !"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:172
+#: code:addons/exdoo_l10n_mx/models/invoice.py:174
+#: code:addons/exdoo_l10n_mx/models/invoice.py:406
+#: code:addons/exdoo_l10n_mx/models/invoice.py:408
+#, python-format
+msgid "Error"
+msgstr "Error"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:146
+#: code:addons/exdoo_l10n_mx/models/invoice.py:180
+#: code:addons/exdoo_l10n_mx/models/invoice.py:206
+#: code:addons/exdoo_l10n_mx/models/invoice.py:208
+#: code:addons/exdoo_l10n_mx/models/invoice.py:210
+#: code:addons/exdoo_l10n_mx/models/invoice.py:212
+#: code:addons/exdoo_l10n_mx/models/invoice.py:214
+#: code:addons/exdoo_l10n_mx/models/invoice.py:234
+#: code:addons/exdoo_l10n_mx/models/invoice.py:316
+#: code:addons/exdoo_l10n_mx/models/invoice.py:394
+#: code:addons/exdoo_l10n_mx/models/invoice.py:414
+#, python-format
+msgid "Error !"
+msgstr "Error !"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/wizard/account_change_currency.py:69
+#: code:addons/exdoo_l10n_mx/wizard/account_change_currency.py:75
+#, python-format
+msgid "Error!"
+msgstr "Error!"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,state_id:0
+msgid "Estado"
+msgstr "Estado"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Esto es una representación impresa de un CFDI"
+msgstr "Esto es una representación impresa de un CFDI"
+
+#. module: exdoo_l10n_mx
+#: field:product.product,property_account_expense:0
+msgid "Expense Account"
+msgstr "Expense Account"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,invoice_id:0
+msgid "Factura"
+msgstr "Factura"
+
+#. module: exdoo_l10n_mx
+#: model:ir.actions.report.xml,name:exdoo_l10n_mx.custom_invoice_pdf
+msgid "Factura CFDI 3.3"
+msgstr "Factura CFDI 3.3"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Factura:"
+msgstr "Factura:"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,date_invoice_tz:0
+msgid "Fecha de factura con TZ"
+msgstr "Fecha de factura con TZ"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Fecha de timbrado"
+msgstr "Fecha de timbrado"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,date_due:0 field:clave.prod.uom,date_due:0
+#: field:res.reg.fiscal,date_due:0 field:res.uso.cfdi,date_due:0
+msgid "Fecha fin de vigencia"
+msgstr "Fecha fin de vigencia"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,date:0 field:clave.prod.uom,date:0
+#: field:res.reg.fiscal,date:0 field:res.uso.cfdi,date:0
+msgid "Fecha inicio de vigencia"
+msgstr "Fecha inicio de vigencia"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,invoice_datetime:0
+msgid "Fecha y hora de factura"
+msgstr "Fecha y hora de factura"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,fname_xslt:0
+msgid "File XML Parser (.xslt)"
+msgstr "File XML Parser (.xslt)"
+
+#. module: exdoo_l10n_mx
+#: field:res.reg.fiscal,fisica:0 field:res.uso.cfdi,fisica:0
+msgid "Fisica"
+msgstr "Fisica"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,fname_xslt:0
+msgid "Folder in server with XSLT file"
+msgstr "Folder in server with XSLT file"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,cfdi_folio_fiscal:0
+msgid "Folio Fiscal(UUID)"
+msgstr "Folio Fiscal(UUID)"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Folio fiscal"
+msgstr "Folio fiscal"
+
+#. module: exdoo_l10n_mx
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_res_forma_pago_tree
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_res_forma_pago
+#: field:partner.invoice.wizard,pay_forma_id:0
+#: view:res.forma.pago:exdoo_l10n_mx.view_res_forma_pago
+#: view:res.forma.pago:exdoo_l10n_mx.view_res_forma_pago_tree
+msgid "Forma de Pago"
+msgstr "Forma de Pago"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,forma_pago_id:0 field:res.partner,forma_pago_id:0
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Forma de pago"
+msgstr "Forma de pago"
+
+#. module: exdoo_l10n_mx
+#: view:params.pac:exdoo_l10n_mx.view_params_pac_search
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_search
+msgid "Group By..."
+msgstr "Group By..."
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,id:0 field:clave.prod.uom,id:0
+#: field:facturae.certificate.library,id:0 field:params.pac,id:0
+#: field:partner.invoice.wizard,id:0
+#: field:report.exdoo_l10n_mx.invoice_pdf,id:0
+#: field:res.company.facturae.certificate,id:0 field:res.forma.pago,id:0
+#: field:res.met.pago,id:0 field:res.reg.fiscal,id:0 field:res.uso.cfdi,id:0
+msgid "ID"
+msgstr "ID"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "IMPORTE"
+msgstr "IMPORTE"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "IVA:"
+msgstr "IVA:"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:316
+#, python-format
+msgid "Impuesto %s no tiene Clave SAT !"
+msgstr "Impuesto %s no tiene Clave SAT !"
+
+#. module: exdoo_l10n_mx
+#: view:params.pac:exdoo_l10n_mx.view_params_pac_search
+msgid "Inactive"
+msgstr "Inactive"
+
+#. module: exdoo_l10n_mx
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_search
+msgid "Inactivo"
+msgstr "Inactivo"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,ieps_tras:0
+msgid "Incluir IEPS trasladado"
+msgstr "Incluir IEPS trasladado"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,iva_tras:0
+msgid "Incluir IVA trasladado"
+msgstr "Incluir IVA trasladado"
+
+#. module: exdoo_l10n_mx
+#: field:product.product,property_account_income:0
+msgid "Income Account"
+msgstr "Income Account"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,active:0
+msgid "Indicate if this certificate is active"
+msgstr "Indicate if this certificate is active"
+
+#. module: exdoo_l10n_mx
+#: help:params.pac,active:0
+msgid "Indicate if this param is active"
+msgstr "Indicate if this param is active"
+
+#. module: exdoo_l10n_mx
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_form
+msgid "Informacion  Extra"
+msgstr "Informacion  Extra"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.view_res_company_form_inh_l10n_mx_facturae
+msgid "Informacion Extra"
+msgstr "Informacion Extra"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.view_res_company_form_inh_l10n_mx_facturae
+#: view:res.company.facturae.certificate:exdoo_l10n_mx.view_res_company_facturae_certificate_form
+msgid "Informacion General"
+msgstr "Informacion General"
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_account_invoice
+msgid "Invoice"
+msgstr "Factura"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice_datetime.py:222
+#, python-format
+msgid "Invoice dates should be equal"
+msgstr "Invoice dates should be equal"
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_account_journal
+msgid "Journal"
+msgstr "Diario"
+
+#. module: exdoo_l10n_mx
+#: sql_constraint:clave.prod.serv:0 sql_constraint:clave.prod.uom:0
+#: sql_constraint:res.uso.cfdi:0
+msgid "La clave debe ser unica"
+msgstr "La clave debe ser unica"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,__last_update:0 field:clave.prod.uom,__last_update:0
+#: field:facturae.certificate.library,__last_update:0
+#: field:params.pac,__last_update:0
+#: field:partner.invoice.wizard,__last_update:0
+#: field:report.exdoo_l10n_mx.invoice_pdf,__last_update:0
+#: field:res.company.facturae.certificate,__last_update:0
+#: field:res.forma.pago,__last_update:0 field:res.met.pago,__last_update:0
+#: field:res.reg.fiscal,__last_update:0 field:res.uso.cfdi,__last_update:0
+msgid "Last Modified on"
+msgstr "Last Modified on"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,write_uid:0 field:clave.prod.uom,write_uid:0
+#: field:params.pac,write_uid:0 field:partner.invoice.wizard,write_uid:0
+#: field:res.company.facturae.certificate,write_uid:0
+#: field:res.forma.pago,write_uid:0 field:res.met.pago,write_uid:0
+#: field:res.reg.fiscal,write_uid:0 field:res.uso.cfdi,write_uid:0
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,write_date:0 field:clave.prod.uom,write_date:0
+#: field:params.pac,write_date:0 field:partner.invoice.wizard,write_date:0
+#: field:res.company.facturae.certificate,write_date:0
+#: field:res.forma.pago,write_date:0 field:res.met.pago,write_date:0
+#: field:res.reg.fiscal,write_date:0 field:res.uso.cfdi,write_date:0
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,l10n_mx_city2:0
+#: view:res.company:exdoo_l10n_mx.res_company_inherit_form_view
+#: field:res.company,l10n_mx_city2:0
+#: view:res.partner:exdoo_l10n_mx.res_partner_inherit_form_address_mex_view
+#: field:res.partner,l10n_mx_city2:0
+msgid "Localidad"
+msgstr "Localidad"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:187
+#, python-format
+msgid "Localidad..."
+msgstr "Localidad..."
+
+#. module: exdoo_l10n_mx
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_res_met_pago_tree
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_res_met_pago
+#: view:res.met.pago:exdoo_l10n_mx.view_res_met_pago
+#: view:res.met.pago:exdoo_l10n_mx.view_res_met_pago_tree
+msgid "Metodo de Pago"
+msgstr "Metodo de Pago"
+
+#. module: exdoo_l10n_mx
+#: field:res.partner,met_pago_id:0
+msgid "Metodo de pago"
+msgstr "Metodo de pago"
+
+#. module: exdoo_l10n_mx
+#: field:res.reg.fiscal,moral:0 field:res.uso.cfdi,moral:0
+msgid "Moral"
+msgstr "Moral"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,pay_method_id:0
+msgid "Método de Pago"
+msgstr "Método de Pago"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,met_pago_id:0
+msgid "Método de pago"
+msgstr "Método de pago"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Métodos de pago"
+msgstr "Métodos de pago"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,namespace:0
+msgid "NameSpace"
+msgstr "NameSpace"
+
+#. module: exdoo_l10n_mx
+#: selection:clave.prod.serv,ieps_tras:0 selection:clave.prod.serv,iva_tras:0
+msgid "No"
+msgstr "No"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:192
+#, python-format
+msgid "No Exterior..."
+msgstr "No Exterior..."
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:193
+#, python-format
+msgid "No Interior..."
+msgstr "No Interior..."
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:146
+#: code:addons/exdoo_l10n_mx/models/invoice.py:394
+#, python-format
+msgid "No tienes definido certificado para esta compañia !"
+msgstr "No tienes definido certificado para esta compañia !"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:174
+#, python-format
+msgid "No tienes folios asignados, consulta en info@experts.com.mx"
+msgstr "No tienes folios asignados, consulta en info@experts.com.mx"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:408
+#, python-format
+msgid "No tienes folios asignados, los puedes adquirir en: http://experts.com.mx/page/folios-cfdi"
+msgstr "No tienes folios asignados, los puedes adquirir en: http://experts.com.mx/page/folios-cfdi"
+
+#. module: exdoo_l10n_mx
+#: field:res.company,l10n_mx_street3:0 field:res.partner,l10n_mx_street3:0
+msgid "No. Exterior"
+msgstr "No. Exterior"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.res_company_inherit_form_view
+#: view:res.partner:exdoo_l10n_mx.res_partner_inherit_form_address_mex_view
+msgid "No. Exterior..."
+msgstr "No. Exterior..."
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,l10n_mx_street3:0
+msgid "No. Externo"
+msgstr "No. Externo"
+
+#. module: exdoo_l10n_mx
+#: field:res.partner,l10n_mx_street4:0
+msgid "No. Interior"
+msgstr "No. Interior"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,l10n_mx_street4:0
+#: field:res.company,l10n_mx_street4:0
+msgid "No. Interno"
+msgstr "No. Interno"
+
+#. module: exdoo_l10n_mx
+#: view:res.company:exdoo_l10n_mx.res_company_inherit_form_view
+#: view:res.partner:exdoo_l10n_mx.res_partner_inherit_form_address_mex_view
+msgid "No. Interno..."
+msgstr "No. Interno..."
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.serv,name:0 field:clave.prod.uom,name:0
+#: field:params.pac,name:0
+msgid "Nombre"
+msgstr "Nombre"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Nota de crédito:"
+msgstr "Nota de crédito:"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,serial_number:0
+msgid "Number of serie of the certificate"
+msgstr "Number of serie of the certificate"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,acc_payment:0
+msgid "Número de cuenta"
+msgstr "Número de cuenta"
+
+#. module: exdoo_l10n_mx
+#: selection:clave.prod.serv,ieps_tras:0 selection:clave.prod.serv,iva_tras:0
+msgid "Opcional"
+msgstr "Opcional"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "P.UNITARIO"
+msgstr "P.UNITARIO"
+
+#. module: exdoo_l10n_mx
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_pacs
+msgid "PACS"
+msgstr "PACS"
+
+#. module: exdoo_l10n_mx
+#: view:website:report.external_layout_footer
+msgid "Page:"
+msgstr "Página:"
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,country_id:0
+msgid "Pais"
+msgstr "Pais"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:194
+#, python-format
+msgid "Pais..."
+msgstr "Pais..."
+
+#. module: exdoo_l10n_mx
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_params_pac
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_params_pac
+msgid "Parametros PAC"
+msgstr "Parametros PAC"
+
+#. module: exdoo_l10n_mx
+#: view:params.pac:exdoo_l10n_mx.view_params_pac_form
+#: view:params.pac:exdoo_l10n_mx.view_params_pac_search
+#: view:params.pac:exdoo_l10n_mx.view_params_pac_tree
+msgid "Parametros del PAC"
+msgstr "Parametros del PAC"
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_res_partner
+msgid "Partner"
+msgstr "Empresa"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,method_type:0
+msgid "Proceso"
+msgstr "Proceso"
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_product_product
+msgid "Product"
+msgstr "Producto"
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_product_uom
+msgid "Product Unit of Measure"
+msgstr "Unidad de medida del producto"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:234
+#, python-format
+msgid "Producto %s no tiene ClaveServ SAT !"
+msgstr "Producto %s no tiene ClaveServ SAT !"
+
+#. module: exdoo_l10n_mx
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_product_cfdi
+msgid "Productos CFDI"
+msgstr "Productos CFDI"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "R.F.C."
+msgstr "R.F.C."
+
+#. module: exdoo_l10n_mx
+#: field:partner.invoice.wizard,vat:0
+msgid "RFC"
+msgstr "RFC"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Receptor:"
+msgstr "Receptor:"
+
+#. module: exdoo_l10n_mx
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_res_reg_fiscal_tree
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_res_reg_fiscal
+#: view:res.reg.fiscal:exdoo_l10n_mx.view_res_reg_fiscal_form
+#: view:res.reg.fiscal:exdoo_l10n_mx.view_res_reg_fiscal_tree
+msgid "Regimen Fiscal"
+msgstr "Regimen Fiscal"
+
+#. module: exdoo_l10n_mx
+#: field:res.partner,reg_fis_id:0
+msgid "Regimen fiscal SAT"
+msgstr "Regimen fiscal SAT"
+
+#. module: exdoo_l10n_mx
+#: help:res.partner,vat_split:0
+msgid "Remove the prefix of the country of the VAT"
+msgstr "Remove the prefix of the country of the VAT"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:172
+#: code:addons/exdoo_l10n_mx/models/invoice.py:406
+#, python-format
+msgid "Revise su conexión a Internet, verifique que puede acceder a https://experts.com.mx, si aún tiene problemas escríbanos un correo a: info@experts.com.mx"
+msgstr "Revise su conexión a Internet, verifique que puede acceder a https://experts.com.mx, si aún tiene problemas escríbanos un correo a: info@experts.com.mx"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Sello digital CFDI:"
+msgstr "Sello digital CFDI:"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Sello digital SAT:"
+msgstr "Sello digital SAT:"
+
+#. module: exdoo_l10n_mx
+#: view:params.pac:exdoo_l10n_mx.view_params_pac_search
+msgid "Sequence"
+msgstr "Sequence"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,sequence:0
+msgid "Sequencia"
+msgstr "Sequencia"
+
+#. module: exdoo_l10n_mx
+#: field:res.company.facturae.certificate,serial_number:0
+msgid "Serial Number"
+msgstr "Serial Number"
+
+#. module: exdoo_l10n_mx
+#: help:res.company,certificate_id:0
+msgid "Serial Number of the             certificate active and inside of dates in this company"
+msgstr "Serial Number of the             certificate active and inside of dates in this company"
+
+#. module: exdoo_l10n_mx
+#: field:ir.sequence,serie:0
+msgid "Serie de Folios"
+msgstr "Serie de Folios"
+
+#. module: exdoo_l10n_mx
+#: selection:clave.prod.serv,ieps_tras:0 selection:clave.prod.serv,iva_tras:0
+msgid "Si"
+msgstr "Si"
+
+#. module: exdoo_l10n_mx
+#: field:clave.prod.uom,simbol:0
+msgid "Simbolo"
+msgstr "Simbolo"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:191
+#, python-format
+msgid "State"
+msgstr "State"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Sub-Total:"
+msgstr "Sub-Total:"
+
+#. module: exdoo_l10n_mx
+#: field:product.product,supplier_taxes_id:0
+msgid "Supplier Taxes"
+msgstr "Impuestos de proveeedor"
+
+#. module: exdoo_l10n_mx
+#: model:ir.model,name:exdoo_l10n_mx.model_account_tax
+msgid "Tax"
+msgstr "Impuesto"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+#: view:website:report.external_layout_header
+msgid "Tel:"
+msgstr "Tel:"
+
+#. module: exdoo_l10n_mx
+#: help:params.pac,user_id:0
+msgid "The user responsible for this params pac"
+msgstr "Este usuario es responsable de los parámetros del PAC"
+
+#. module: exdoo_l10n_mx
+#: help:product.product,property_account_expense:0
+msgid "This account will be used for invoices instead of the default one to value expenses for the current product."
+msgstr "This account will be used for invoices instead of the default one to value expenses for the current product."
+
+#. module: exdoo_l10n_mx
+#: help:product.product,property_account_income:0
+msgid "This account will be used for invoices instead of the default one to value sales for the current product."
+msgstr "This account will be used for invoices instead of the default one to value sales for the current product."
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,certificate_file:0
+msgid "This file .cer is proportionate                                            by the SAT"
+msgstr "El archivo.cer es proporcionado                                            por el SAT"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,certificate_key_file:0
+msgid "This file .key is             proportionate by the SAT"
+msgstr "El archivo.key lo             proporciona el SAT."
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,certificate_file_pem:0
+msgid "This file is             generated with the file.cer"
+msgstr "Este archivo es             generado con el archivo.cer"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,certificate_key_file_pem:0
+msgid "This file is generated with the             file.key"
+msgstr "Este archivo es generado con el             archivo.key"
+
+#. module: exdoo_l10n_mx
+#: help:res.company.facturae.certificate,certificate_password:0
+msgid "This password is             proportionate by the SAT"
+msgstr "La contraseña la             proporciona el SAT"
+
+#. module: exdoo_l10n_mx
+#: field:account.invoice,sign:0 field:partner.invoice.wizard,sign:0
+msgid "Timbrada"
+msgstr "Timbrada"
+
+#. module: exdoo_l10n_mx
+#: selection:params.pac,method_type:0
+msgid "Timbrar"
+msgstr "Timbrar"
+
+#. module: exdoo_l10n_mx
+#: field:res.company,demo:0
+msgid "Timbrar en Demo"
+msgstr "Timbrar en Demo"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Total:"
+msgstr "Total:"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "UNIDAD"
+msgstr "UNIDAD"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,url_webservice:0
+msgid "URL WebService"
+msgstr "URL WebService"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,user_id:0
+msgid "User Params Pac"
+msgstr "User Params Pac"
+
+#. module: exdoo_l10n_mx
+#: field:res.partner,uso_cfdi_id:0
+msgid "Uso CFDI"
+msgstr "Uso CFDI"
+
+#. module: exdoo_l10n_mx
+#: model:ir.actions.act_window,name:exdoo_l10n_mx.action_res_uso_cfdi_tree
+#: model:ir.ui.menu,name:exdoo_l10n_mx.menu_res_uso_cfdi
+#: view:res.uso.cfdi:exdoo_l10n_mx.view_res_uso_cfdi_form
+#: view:res.uso.cfdi:exdoo_l10n_mx.view_res_uso_cfdi_tree
+msgid "UsoCFDI"
+msgstr "UsoCFDI"
+
+#. module: exdoo_l10n_mx
+#: field:params.pac,user:0
+msgid "Usuario"
+msgstr "Usuario"
+
+#. module: exdoo_l10n_mx
+#: field:res.partner,vat_split:0
+msgid "VAT Split"
+msgstr "VAT Split"
+
+#. module: exdoo_l10n_mx
+#: view:website:exdoo_l10n_mx.invoice_pdf
+msgid "Vendedor"
+msgstr "Vendedor"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice.py:153
+#, python-format
+msgid "Warning"
+msgstr "Warning"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/invoice_datetime.py:221
+#: code:addons/exdoo_l10n_mx/models/res_company.py:176
+#, python-format
+msgid "Warning!"
+msgstr "Warning!"
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_company.py:177
+#, python-format
+msgid ""
+"You certificate file, key file or password                         is incorrect.\n"
+"Verify uppercase and lowercase"
+msgstr ""
+"El archivo de certificado, de llave o contraseña                         son incorrectas.\n"
+"Verifíquela nuevamente, tome en cuenta que es sensible a minúsculas y mayúsculas."
+
+#. module: exdoo_l10n_mx
+#: code:addons/exdoo_l10n_mx/models/res_partner.py:190
+#, python-format
+msgid "ZIP"
+msgstr "ZIP"

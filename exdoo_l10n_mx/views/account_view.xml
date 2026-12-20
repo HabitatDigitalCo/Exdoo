@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+
+        <record model="ir.ui.view" id="view_account_journal_view_form_inh_multisuc">
+            <field name="name">view.account.journal.view.form.inh.multisuc</field>
+            <field name="model">account.journal</field>
+            <field name="inherit_id" ref="account.view_account_journal_form"/>
+            <field name="arch" type="xml">
+                <data>
+                    <notebook position="inside">
+                        <page name="journal_fiscal" string="Contabilidad electronica" groups="exdoo_l10n_mx.group_manager_cfdi" invisible="type != 'sale'">
+                            <group>
+                                <group>
+                                    <field name="serie"/>
+                                    <field name="company2_id" />
+                                    <field name="type_acce" />
+                                </group>
+                                <group>
+                                    <field name="address_invoice_company_id" domain="[('id', 'in', address_allow_invoice_company_ids)]" />
+                                    
+                                    <field name="sequence_adv_id" invisible="type_acce == 'inv'" required="type_acce == 'adv'"/>
+                                </group>
+                            </group>
+                            <group>
+                                <field name="address_allow_invoice_company_ids" invisible="1"/>
+                            </group>
+                        </page>
+                    </notebook>
+                    <field name="type" position="after">
+                        <field name="forma_pago_id"/>
+                    </field>
+                    <field name="default_account_id" position="attributes">
+                        <attribute name="required">'id' != False and 'type' == 'sale'</attribute>
+                    </field>
+                </data>
+            </field>
+        </record>
+        
+        <record id="tax_code_sat" model="ir.ui.view">
+            <field name="name">tax.code.sat</field>
+            <field name="model">account.tax</field>
+            <field name="inherit_id" ref="account.view_tax_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='tax_group_id']" position="after">
+                   <field name="code_sat"/>
+                </xpath>
+            </field>
+        </record>        
+
+    </data>
+</openerp>

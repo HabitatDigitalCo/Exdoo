@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2016 ABF OSIELL <http://osiell.com>
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+
+    <record id="cron_invoice_to_cancel" model="ir.cron">
+        <field name="name">Cancelar XML de facturas</field>
+        <field name="interval_number">2</field>
+        <field name="interval_type">hours</field>
+        <field name="model_id" ref="model_account_move"/>
+        <field name="code">model.cron_invoice_to_cancel()</field>
+        <field name="state">code</field>
+    </record>
+
+    <record id="cron_datedue_csd" model="ir.cron">
+        <field name="name">Vencimiento de certificados</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="model_id" ref="model_res_company"/>
+        <field name="code">model.action_send_notification_date_due_csd()</field>
+        <field name="state">code</field>
+    </record>
+</odoo>

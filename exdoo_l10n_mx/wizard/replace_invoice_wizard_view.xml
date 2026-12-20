@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        
+        <record model="ir.ui.view" id="replace_invoice_sat_wizard_form">
+            <field name="name">replace.invoice.sat.wizard.form</field>
+            <field name="type">form</field>
+            <field name="model">replace.invoice.sat.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Factura a sustituir">
+                    <group>
+                        <field name="invoice_id" colspan="4" options="{'no_create': True}"/>
+                    </group>
+                    <group invisible="'text_info' == False">
+                        <field name="text_info" readonly="1"/>
+                    </group>
+                    <footer>
+                        <button name="action_replace_invoice" string="Substituir Factura" type="object" class="oe_highlight"/> 
+                        <button special="cancel" string="Cerrar" class="oe_link"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record id="replace_invoice_sat_wizard_action" model="ir.actions.act_window">
+            <field name="name">Sustituir Facturas SAT</field>
+            <field name="res_model">replace.invoice.sat.wizard</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+        
+        <menuitem id="menu_replace_invoice_sat_wizard" name="Sustituir Facturas SAT" parent="account.menu_finance_receivables" sequence="16" action="exdoo_l10n_mx.replace_invoice_sat_wizard_action"/>
+        
+    </data>
+</openerp>

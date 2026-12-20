@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <record id="wizard_read_xml_form" model="ir.ui.view">
+            <field name="name">exdoo.read.xml.form</field>
+            <field name="model">exdoo.read.xml.sat</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+                <form string="Importar XML" >
+                    <group string="Archivo">
+                        <field name="xml_file" filename="xml_datas_fname" string="XML"/>   
+                    </group>
+                    <footer>
+                        <button name="save_and_import_xml" string="Guardar e Importar XML" type="object" class="btn-primary"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+    </data>
+</openerp>

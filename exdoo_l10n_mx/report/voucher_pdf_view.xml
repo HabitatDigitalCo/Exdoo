@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <!-- css -->
+        <template id="report_styles_payment">
+            <xpath expr=".">
+                <t>
+                    .header_{
+                        background-color: #FFFFFF;
+                        height: 110px;
+                        width: 100%;
+                        position: absolute;
+                        top: 0px;
+                        left: 0px;
+                        border-bottom: 2px solid grey;
+                        margin-top: 20px;
+                    }
+                    .footer_{
+                        background-color: #FFFFFF;
+                        height: 60px;
+                        width: 100%;
+                        position: absolute;
+                        left: 0px;
+                        color: #ffffff;
+                        border-top: 2px solid grey;
+                    }
+
+                    .address {
+                        color: black;
+                        font-size: 12px;
+                        float: right;
+                        width: 45%;
+                        text-align: right;
+                        margin-right: 5%;
+                        margin-top: 1px;
+                    }
+                    .text_header {
+                        color: grey;
+                        font-size: 12px;
+                        float: right;
+                        width: 35%;
+                        text-align: right;
+                        margin-right: 5%;
+                    }
+                    .txt_web {
+                        width: 50%;
+                        float: left;
+                        color: grey;
+                        font-size: 11px;
+                        margin-left: 10px;
+                        margin-top: 20px;
+                        text-align: center;
+                    }
+                    .txt_email {
+                        color: grey;
+                        font-size: 12px;
+                        float: right;
+                        width: 30%;
+                        text-align: center;
+                        margin-top: 20px;
+                    }
+                    .pagination {
+                        color: grey;
+                        font-size: 11px;
+                        width: 35%;
+                        float: left;
+                        text-align: right;
+                    }
+                    .logo{
+                        float: left;
+                        width: 25%;
+                        height: 50px;
+                        margin-left: 30px;
+                        margin-top: 10px;
+                    }
+                    #emisor {
+                        font-size: 10px;
+                        width: 45%;
+                        float: left;
+                        overflow: auto;
+                        margin-left: 20px;
+                        margin-top: 10px;
+                    }
+                    #receptor {
+                        font-size: 10px;
+                        width: 45%;
+                        float: right;
+                        overflow: auto;
+                        margin-right: 20px;
+                        margin-top: 10px;
+                    }
+                    #headers-inv {
+                        font-size: 10px;
+                        width: 95%;
+                        float: left;
+                        background-color: #F5F5F5;
+                        margin-top: 5px;
+                        margin-bottom: 10px;
+                        margin-left: 20px;
+                        border-bottom: 1px solid gray;
+                    }
+                    .line_inv {
+                        float: left;
+                        width: 95%;
+                        overflow: auto;
+                        margin-bottom: 5px;
+                        border-bottom: 1px dotted gray;
+                        font-size: 10px;
+                        color: #1a1a1a;
+                        margin-left: 20px;
+                    }
+                    .txt_white {
+                        color: white;
+                    }
+                    .text_white {
+                        color: white;
+                    }
+                    #folio {
+                        font-size: 12px;
+                        width: 45%;
+                        float: left;
+                        overflow: auto;
+                        background-color: #F5F5F5;
+                        text-align: left;
+                        margin-left: 20px;
+                        margin-top: 15px;
+                    }
+                    #folio2{
+                        font-size: 12px;
+                        width: 45%;
+                        float: left;
+                        overflow: auto;
+                        background-color: #F5F5F5;
+                        text-align: left;
+                        margin-left: 20px;
+                        margin-top: 15px;
+                    }
+                    #sat{
+                        font-size: 10px;
+                        width: 95%;
+                        clear: left;
+                        float: left;
+                        margin-top: 10px;
+                        margin-left: 20px;
+                    }
+
+                    #promissory-inv {
+                        width: 60%;
+                        margin-left: 20px;
+                        margin-top: 10px;
+                        font-size: 8px;
+                        float: left;
+                        text-align: justify;
+                    }
+                    #sign
+                    {
+                        width: 35%;
+                        font-size: 11px;
+                        float: left;
+                        text-align: center;
+                        margin-top: 30px;
+                        margin-left: 10px;
+                    }
+                    #data-sat{
+                        font-size: 9px;
+                        width: 95%;
+                        float: left;
+                        margin-left: 20px;
+                    }
+                    #sellos {
+                        font-size: 8px;
+                        width: 95%;
+                        float: left;
+                        overflow: auto;
+                        margin-left: 20px;
+                        margin-top: 5px;
+                        text-align: left;
+                    }
+                    #header{
+                        background-color: white;
+                        height: 100px;
+                        width: 100%;
+                        border-bottom: 2px solid black;
+                        margin-bottom: 10px;
+                    }
+                    #logo{
+                        float: left;
+                        width: 45%;
+                        height: 60px;
+                        margin-left: 30px;
+                        margin-top: 0px;
+                    }
+                    #company {
+                        font-size: 12px;
+                        width: 45%;
+                        float: left;
+                        overflow: auto;
+                        margin-top: 0px;
+                    }
+                </t>
+            </xpath>
+        </template>
+
+
+        <!-- Report template -->
+        <template id="voucher_pdf">
+            <t t-set="o" t-value="o" />
+            <!-- web/views/report_templates -->
+            <t t-call="web.report_layout">
+                <div t-attf-class="article o_report_layout_standard o_company_#{o.company_emitter_id.id}_layout" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
+                <!-- page -->
+                <div class="page">
+                    <style type="text/css">
+                        <t t-call="exdoo_l10n_mx.report_styles_payment"/>
+                    </style>
+
+                    <!-- -->
+                    <div id="header_">
+                        <div id="logo">
+                            <!-- <img t-att-src="'data:image/png;base64,%s' % o.company_emitter_id.logo" style="border:auto;max-height: 60px; max-width: 120px;"/> -->
+                            <img t-if="o.company_emitter_id.logo" t-att-src="image_data_uri(o.company_emitter_id.logo)" style="max-height: 70px;" alt="Logo"/><br/>
+                        </div>
+                        <div id="company">
+                            <b><span t-field="o.company_emitter_id.name" /></b><br/>
+                            <span t-field="o.company_emitter_id.partner_id.street" /> <span t-field="o.company_emitter_id.partner_id.street2" /> <span t-field="o.company_emitter_id.l10n_mx_street3" /> <span t-field="o.company_emitter_id.l10n_mx_street4" /> <span>C.P.</span><span t-field="o.company_emitter_id.partner_id.zip" /><br/>
+                            <span t-field="o.company_emitter_id.partner_id.city" /> <span t-field="o.company_emitter_id.partner_id.state_id.name" /> <span t-field="o.company_emitter_id.partner_id.country_id.name" /><br/>
+                            <span>Tel: </span><span t-field="o.company_emitter_id.partner_id.phone" /><br/>
+                        </div>
+                    </div>
+                    <!-- -->
+                    <t t-set="xml_data" t-value="o.get_xml_data()" />
+                    <t t-if="o.state == 'posted'">                       
+                        <div id="folio">
+                            <span><b>Folio: </b><span t-field="o.name" /></span>
+                        </div>
+                    </t>
+                    <div id="folio2">
+                            <span><b>Fecha del Pago: </b><span t-field="o.payment_datetime" /></span>
+                        </div>
+                    <br />
+                    <div id="emisor">
+                        <span><b>Emisor:</b><br/><span t-field="o.company_emitter_id.name" /></span><br/>
+                        <span t-field="o.company_emitter_id.partner_id.street" /> <span t-field="o.company_emitter_id.partner_id.street2" /> <span t-field="o.company_emitter_id.l10n_mx_street3" /> <span t-field="o.company_emitter_id.l10n_mx_street4" /> <span>C.P.</span><span t-field="o.company_emitter_id.partner_id.zip" /><br/>
+                        <span t-field="o.company_emitter_id.city" /> <span t-field="o.company_emitter_id.state_id.name" /> <span t-field="o.company_emitter_id.country_id.name" /><br/>
+                        <span>Tel: </span><span t-field="o.company_emitter_id.phone" /><br/>
+                        <span><b>R.F.C. </b></span><span t-esc="o.get_rfc()" /><br/>
+                    </div>
+                    <div id="receptor">
+                        <span><b>Receptor:</b></span><br/>
+                        <span t-esc="xml_data['name_partner']"/><br/>
+                        <span><b>R.F.C. </b></span><span t-esc="xml_data['rfc_partner']"/><br/>
+                    </div>
+                    <div id="headers-inv">
+                        <div style="float:left; text-align: left; width:10%;">Factura pagada</div>
+                        <div style="float:left; text-align: center; width:30%;">IdDocumento</div>
+                        <div style="float:left; text-align: left; width:10%;">Fecha factura</div>
+                        <div style="float:left; text-align: center; width:10%;">Fecha vencimiento</div>
+                        <div style="float:left; text-align: center; width:10%;">Importe original</div>
+                        <div style="float:left; text-align: right; width:10%;">Saldo inicial</div>
+                        <div style="float:left; text-align: right; width:10%;">Saldo insoluto</div>
+                        <div style="float:left; text-align: right; width:10%;">Monto</div>
+                    </div>
+
+                    <!-- Líneas -->
+                    <t t-foreach="o.get_payment_lines()" t-as="l">
+                        <div class="line_inv" >
+                            <div style="float:left; text-align: center; width:10%;"><span class="txt_white">.</span><span t-esc="l[0]"/></div>
+                            <div style="float:left; text-align: center; width:30%;"><span class="txt_white">.</span><span t-esc="l[1]"/></div>
+                            <div style="float:left; text-align: left; width:10%;"><span class="txt_white">.</span><span t-esc="l[2]"/></div>
+                            <div style="float:left; text-align: center; width:10%;"><span class="txt_white">.</span><span t-esc="l[3]"/><span class="text_white">.</span></div>
+                            <div style="float:left; text-align: center; width:10%;"><span class="txt_white">.</span><span t-esc="l[4]"/><span class="text_white">.</span></div>
+                            <div style="float:left; text-align: right; width:10%;"><span class="txt_white">.</span><span t-esc="l[5]"/></div>
+                            <div style="float:left; text-align: right; width:10%;"><span class="txt_white">.</span><span t-esc="l[6]"/></div>
+                            <div style="float:left; text-align: right; width:10%;"><span class="txt_white">.</span><span t-esc="l[7]"/></div>
+                        </div>
+                    </t>
+
+                    <div style="float: right; clear: right; width: 45%; margin-right: 20px;">
+                        <div style="float: left; text-align: right; width:70%;  border-top: 1px solid gray; background-color: #F5F5F5;"><span>Total Pagado:</span></div>
+                        <div style="float: left; text-align: right; width:30%;  border-top: 1px solid gray; background-color: #F5F5F5;"><span t-esc="o.get_amount_report()" /> <span t-field="o.currency_id.name"/></div>
+                    </div>
+                    <div id="sat">
+                        <span><b>Notas: </b><span t-field="o.notes"/></span>
+                        <br/>
+                        <span><b>Cuenta del depósito: </b></span><br/>
+                        <span>Banco: </span><span t-field="o.partner_bank_id.bank_name"/><br/>
+                        <span>RFC: </span><span t-field="o.partner_bank_id.bank_bic"/><br/>
+                        <span>Cuenta: </span><span t-field="o.partner_bank_id.acc_number"/><br/>
+<!--
+                        <t t-foreach="o.partner_id.bank_ids" t-as="l"><br/>
+                            <span><b>Banco: </b></span><span t-field="l.bank_name"/>, <span><b> RFC: </b></span><span t-field="l.bank_bic"/>,<span><b> Cuenta: </b></span><span t-field="l.acc_number"/>
+                        </t>
+-->
+                    </div>
+
+                    <!-- Condiciones -->
+                    <div id="sat">
+                        <div style="float:left; text-align: center; width:33%; background-color: #F5F5F5; font-weight: bold; font-size: 11px;">Forma de pago</div>
+                        <div style="float:left; text-align: center; width:33%; background-color: #F5F5F5; font-weight: bold; font-size: 11px;">Métodos de pago</div>
+                        <div style="float:left; text-align: center; width:33%; background-color: #F5F5F5; font-weight: bold; font-size: 11px;">Tipo de Cambio</div>
+                    </div>
+                    <div id="data-sat" style="size:9;" >
+                        <div style="float:left; text-align: center; width:33%;"><span t-field="o.forma_pago_id.name"/><span>-</span><span t-field="o.forma_pago_id.description"/></div>
+                        <div style="float:left; text-align: center; width:33%;"><span t-esc="o.journal_id.name"/></div>
+                        <div style="float:left; text-align: center; width:33%;"><span t-esc="xml_data['currency_rate']"/></div>
+
+                    </div>
+
+                    <!-- Datos de facturacion -->
+                    <div id="sat">
+                        <div style="float:left; text-align: center; width:25%; font-weight: bold; background-color: #F5F5F5; font-size: 11px;">Fecha de timbrado</div>
+                        <div style="float:left; text-align: center; width:35%; font-weight: bold; background-color: #F5F5F5; font-size: 11px;">UUID complemento de pago</div>
+                        <div style="float:left; text-align: center; width:20%; font-weight: bold; background-color: #F5F5F5; font-size: 11px;">Certificado del emisor</div>
+                        <div style="float:left; text-align: center; width:20%; font-weight: bold; background-color: #F5F5F5; font-size: 11px;">Certificado SAT</div>
+                    </div>
+                    <div id="data-sat" style="size:9;" >
+                        <div style="float:left; text-align: center; width:25%;"><span t-esc="xml_data['date_sign']"/></div>
+                        <div style="float:left; text-align: center; width:35%;"><span t-esc="xml_data['uuid']"/></div>
+                        <div style="float:left; text-align: center; width:20%;"><span t-esc="xml_data['cer']" /></div>
+                        <div style="float:left; text-align: center; width:20%;"><span t-esc="xml_data['cfdi_cer']" /></div>
+                    </div>
+                    <br/>
+                    <div id="sellos">
+                        <div style="float:left; width:14%;">
+                            <img t-attf-src="data:image/*;base64,{{o.create_qrcode()}}" style="width: 100%;" />
+                        </div>
+                        <div style="float:left; width:84%; size:5;">
+                            <span><b>Sello digital CFDI: </b><span style="text-align: justify;" t-esc="xml_data['cfdi_sello']" /></span><br/>
+                            <span><b>Sello digital SAT: </b><span style="text-align: justify;" t-esc="xml_data['cfdi_folio']" /></span><br/>
+                            <span><b>Cadena original: </b><span style="text-align: justify;" t-esc="o.cfdi_cadena_original" /></span><br/>
+                        </div>
+                        <!-- <div style="float:left; text-align: center; width:100%; background-color: #F5F5F5; margin-top: 10px; font-size: 11px;">Esto es una representación impresa de un Complemento de  pago</div> -->
+                    </div>
+                    <div style="float:left; text-align: center; width:100%; background-color: #F5F5F5; margin-top: 10px; font-size: 11px;">Esto es una representación impresa de un Complemento de  pago</div>
+                </div>
+                <!-- page -->
+                </div>
+            </t>
+        </template>
+
+        <template id="report_payment_pdf_doc">
+            <t t-call="web.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <t t-call="exdoo_l10n_mx.voucher_pdf" t-lang="o.partner_id.lang"/>
+                </t>
+            </t>
+        </template>
+    </data>
+</odoo>

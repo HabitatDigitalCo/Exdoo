@@ -1,0 +1,113 @@
+<odoo>
+    <data>
+        <record id="exdoo_l10n_mx.account_move_cancellation_action" model="ir.actions.report">
+            <field name="name">Cancelación de factura de cliente PDF</field>
+            <field name="model">account.move</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">exdoo_l10n_mx.account_move_cancellation_pdf</field>
+            <field name="report_file">exdoo_l10n_mx.account_move_cancellation_pdf</field>
+            <field name="binding_type">report</field>
+            <field name="binding_model_id" ref="model_account_move"/>
+            <field name="print_report_name">('Acuse_Cancelacion_' + str(object.name or '') + '.pdf')</field>
+        </record>
+
+        <template id="account_move_cancellation_pdf">
+            <t t-call="web.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <t t-call="web.basic_layout">
+                        <div class="page">
+                            <div class="header container">
+                                <div class="row">
+                                    <div style="text-align: left;" class="col-2">
+                                        <img t-att-src="'/web/image/res.company/' + str(o.company_id.id) + '/logo'" 
+                                        style="max-height: 100px; max-width:100%;" alt="Logo"/>
+                                    </div>
+                                    <div class="col-10" style="font-size: 14px;">
+                                        <b>ACUSE DE CANCELACIÓN CFDI </b><br/> 
+                                        <t t-esc="o.name"/> <br/>
+                                        <t t-esc="o.company_id.name"/> <br/>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="align-items: center; justify-content: center; text-align: left; font-size: 12px; margin: 20px;">
+                                <t t-set="move" t-value="o.get_account_move_cancelation_data() or {}"/>
+                                <div class="container" style="font-size: 12px;">
+                                    <!-- Fecha de emisión -->
+                                    <div class="row" style="margin-bottom: 5px;">
+                                        <div class="col-3" style="background-color: #dcdde1; border-radius: 4px; padding: 5px; font-weight: bold;">
+                                            FECHA DE EMISIÓN
+                                        </div>
+                                        <div class="col-9" style="background-color: #e9e9e9; border-radius: 4px; padding: 5px; font-weight: bold;margin-left:5px">
+                                            <span t-if="'cancelled_date' in move" t-esc="move['cancelled_date']"/>
+                                            <span t-else="Estado no disponible"/>
+                                        </div>
+                                    </div>
+                                    <!-- Estado del CFDI -->
+                                    <div class="row" style="margin-bottom: 5px;">
+                                        <div class="col-3" style="background-color: #dcdde1; border-radius: 4px; padding: 5px; font-weight: bold;">
+                                            ESTADO DEL CFDI
+                                        </div>
+                                        <div class="col-9" style="background-color: #e9e9e9; border-radius: 4px; padding: 5px; font-weight: bold;margin-left:5px">
+                                            <span t-if="'status_cfdi' in move" t-esc="move['status_cfdi']"/>
+                                            <span t-else="Estado no disponible"/>
+                                        </div>
+                                    </div>
+                                    <!-- RFC Emisor -->
+                                    <div class="row" style="margin-bottom: 5px;">
+                                        <div class="col-3" style="background-color: #dcdde1; border-radius: 4px; padding: 5px; font-weight: bold;">
+                                            RFC EMISOR
+                                        </div>
+                                        <div class="col-9" style="background-color: #e9e9e9; border-radius: 4px; padding: 5px; font-weight: bold;margin-left:5px">
+                                            <span t-if="'rfc_emisor' in move" t-esc="move['rfc_emisor']"/>
+                                            <span t-else="RFC no disponible"/>
+                                        </div>
+                                    </div>
+                                    <!-- Estado de la cancelación -->
+                                    <div class="row" style="margin-bottom: 5px;">
+                                        <div class="col-3" style="background-color: #dcdde1; border-radius: 4px; padding: 5px; font-weight: bold;">
+                                            ESTADO DE LA CANCELACIÓN
+                                        </div>
+                                        <div class="col-9" style="background-color: #e9e9e9; border-radius: 4px; padding: 5px; font-weight: bold;margin-left:5px">
+                                            <span t-if="'status_cancel' in move" t-esc="move['status_cancel']"/>
+                                            <span t-else="Estado no disponible"/>
+                                        </div>
+                                    </div>
+                                    <!-- RFC Receptor -->
+                                    <div class="row" style="margin-bottom: 5px;">
+                                        <div class="col-3" style="background-color: #dcdde1; border-radius: 4px; padding: 5px; font-weight: bold;">
+                                            RFC RECEPTOR
+                                        </div>
+                                        <div class="col-9" style="background-color: #e9e9e9; border-radius: 4px; padding: 5px; font-weight: bold;margin-left:5px">
+                                            <span t-if="'rfc_receptor' in move" t-esc="move['rfc_receptor']"/>
+                                            <span t-else="RFC no disponible"/>
+                                        </div>
+                                    </div>
+                                    <!-- Folio Fiscal -->
+                                    <div class="row" style="margin-bottom: 5px;">
+                                        <div class="col-3" style="background-color: #dcdde1; border-radius: 4px; padding: 5px; font-weight: bold;">
+                                            FOLIO FISCAL
+                                        </div>
+                                        <div class="col-9" style="background-color: #e9e9e9; border-radius: 4px; padding: 5px; font-weight: bold;margin-left:5px">
+                                            <span t-if="'uuid' in move" t-esc="move['uuid']"/>
+                                            <span t-else="Folio fiscal no disponible"/>
+                                        </div>
+                                    </div>
+                                    <!-- Sello Digital SAT -->
+                                    <div class="row" style="margin-bottom: 5px;">
+                                        <div class="col-3" style="background-color: #dcdde1; border-radius: 4px; padding: 5px; font-weight: bold;">
+                                            SELLO DIGITAL SAT
+                                        </div>
+                                        <div class="col-9" style="background-color: #e9e9e9; border-radius: 4px; padding: 5px; font-weight: bold;margin-left:5px">
+                                            <span t-if="'sello_sat' in move" t-esc="move['sello_sat']"/>
+                                            <span t-else="Sello digital SAT no disponible"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </t>
+            </t>
+        </template>
+    </data>
+</odoo>

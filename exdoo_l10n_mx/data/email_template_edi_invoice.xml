@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<odoo>
+
+    <!-- Mail template are declared in a NOUPDATE block
+         so users can freely customize/delete them -->
+    <data>
+
+        <record id="account.email_template_edi_invoice" model="mail.template">
+            <field name="name" ref="exdoo_l10n_mx.custom_invoice_pdf"/>
+        </record>
+
+    </data>
+</odoo>

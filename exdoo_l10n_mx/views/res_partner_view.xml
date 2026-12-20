@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        
+        <!-- Uso FDI para catalogo SAT -->
+        <record id="view_res_uso_cfdi_form" model="ir.ui.view">
+            <field name="name">view.res.uso.cfdi.form</field>
+            <field name="model">res.uso.cfdi</field>
+            <field name="arch" type="xml">
+                <form string="Uso de CFDI" editable="top">
+                    <sheet>
+                        <group>
+                            <separator string="Uso de CFDI" colspan="2"/>
+                            <field name="name" colspan="2"/>
+                            <field name="description" colspan="4"/>
+                            <field name="fisica" />
+                            <field name="moral" />
+                            <field name="date"/>
+                            <field name="date_due"/>
+                        </group>
+                        <span>Régimen fiscal</span>
+                        <field name="reg_fiscal_ids">
+                            <list editable="bottom">
+                                <control>
+                                    <create name="add_reg_fiscal" string="Agregar régimen fiscal"/>
+                                </control>
+                                <field name="name" string="Código" placeholder="767615"
+                                options="{'no_create': True, 'no_edit': True}" readonly="1"/>
+                                <field name="description" string="Descripción" options="{'no_edit': True}" readonly="1"/>
+                            </list>
+                        </field>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_res_uso_cfdi_tree" model="ir.ui.view">
+            <field name="name">view.res.uso.cfdi.tree</field>
+            <field name="model">res.uso.cfdi</field>
+            <field name="arch" type="xml">
+                <list string="Uso de CFDI" editable="top">
+                    <header>
+                        <button string="Auto rellenar huecos" name="auto_filler" type="object" class="oe_highlight"/>
+                    </header>
+                    <field name="name"/>
+                    <field name="description"/>
+                    <field name="fisica" />
+                    <field name="moral" />
+                    <field name="date"/>
+                    <field name="date_due"/>
+                    <field name="reg_fiscal_ids" widget="many2many_tags"/>
+                    <button name="action_read_cfdi" type="object" string="Configurar" class="float-right btn-secondary"/>
+                </list>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="view_res_uso_cfdi_search">
+            <field name="name">view.res.uso.cfdi.search</field>
+            <field name="model">res.uso.cfdi</field>
+            <field name="arch" type="xml">
+            <search string="Busqueda Uso de CFDI">
+                <field name="description" string="Descripción" filter_domain="['|', ('description', 'ilike', self), ('name', 'ilike', self)]"/>
+                <field name="name"/>
+            </search>
+            </field>
+        </record>
+
+        <record id="action_res_uso_cfdi_tree" model="ir.actions.act_window">
+            <field name="name">Uso de CFDI</field>
+            <field name="res_model">res.uso.cfdi</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_mode">list,form</field>
+            <field name="view_id" ref="view_res_uso_cfdi_tree"/>
+        </record>
+
+        <menuitem id="menu_res_partner_account" sequence="40" name="Catálogos SAT"
+                  parent="account.menu_finance_configuration" groups="exdoo_l10n_mx.group_manager_cfdi"/>
+        <menuitem action="action_res_uso_cfdi_tree"
+                  id="menu_res_uso_cfdi" sequence="2"
+                  parent="menu_res_partner_account"
+        />
+        
+        <!-- Nuevo catalogo Regimen Fiscal SAT -->
+        <record id="view_res_reg_fiscal_form" model="ir.ui.view">
+            <field name="name">view.res.reg.fiscal.form</field>
+            <field name="model">res.reg.fiscal</field>
+            <field name="arch" type="xml">
+                <form string="Regimen Fiscal">
+                    <sheet>
+                        <group>
+                            <separator string="Regimen Fiscal" colspan="2"/>
+                            <field name="name" colspan="2"/>
+                            <field name="description" colspan="4"/>
+                            <field name="fisica" />
+                            <field name="moral" />
+                            <field name="date"/>
+                            <field name="date_due"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_res_reg_fiscal_tree" model="ir.ui.view">
+            <field name="name">view.res.reg.fiscal.tree</field>
+            <field name="model">res.reg.fiscal</field>
+            <field name="arch" type="xml">
+                <list string="Regimen Fiscal" editable="top">
+                    <field name="name"/>
+                    <field name="description"/>
+                    <field name="fisica" />
+                    <field name="moral" />
+                    <field name="date"/>
+                    <field name="date_due"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="action_res_reg_fiscal_tree" model="ir.actions.act_window">
+            <field name="name">Regimen Fiscal</field>
+            <field name="res_model">res.reg.fiscal</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_mode">list,form</field>
+            <field name="view_id" ref="view_res_reg_fiscal_tree"/>
+        </record>
+
+        <record model="ir.ui.view" id="view_res_reg_fiscal_search">
+            <field name="name">view.res.reg.fiscal.search</field>
+            <field name="model">res.reg.fiscal</field>
+            <field name="arch" type="xml">
+                <search string="Busqueda Regimen fiscal">
+                    <field name="description" string="Descripción" filter_domain="['|', ('description', 'ilike', self), ('name', 'ilike', self)]"/>
+                    <field name="name"/>
+                </search>
+            </field>
+        </record>
+
+        <menuitem action="action_res_reg_fiscal_tree"
+                  id="menu_res_reg_fiscal" sequence="3"
+                  parent="menu_res_partner_account"
+        />
+
+        <!-- Forma de Pago del  SAT -->        
+        <record id="view_res_forma_pago" model="ir.ui.view">
+            <field name="name">view.res.forma.pago.form</field>
+            <field name="model">res.forma.pago</field>
+            <field name="arch" type="xml">
+                <form string="Forma de Pago">
+                    <sheet>
+                        <group>
+                            <separator string="Forma de Pago" colspan="2"/>
+                            <field name="name" colspan="2"/>
+                            <field name="description" colspan="4"/>
+                            <field name="bancarizado" />
+                            <field name="required_bank_account" />
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_res_forma_pago_tree" model="ir.ui.view">
+            <field name="name">view.res.forma.pago.tree</field>
+            <field name="model">res.forma.pago</field>
+            <field name="arch" type="xml">
+                <list string="Forma de Pago" editable="top">
+                    <field name="name"/>
+                    <field name="description"/>
+                    <field name="bancarizado" />
+                    <field name="required_bank_account" />
+                </list>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="view_res_forma_pago_search">
+            <field name="name">view.res.forma.pago.search</field>
+            <field name="model">res.forma.pago</field>
+            <field name="arch" type="xml">
+                <search string="Busqueda Forma Pago">
+                    <field name="description" string="Descripción" filter_domain="['|', ('description', 'ilike', self), ('name', 'ilike', self)]"/>
+                    <field name="name"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="action_res_forma_pago_tree" model="ir.actions.act_window">
+            <field name="name">Forma de Pago</field>
+            <field name="res_model">res.forma.pago</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_mode">list,form</field>
+            <field name="view_id" ref="view_res_forma_pago_tree"/>
+        </record>
+
+        <menuitem action="action_res_forma_pago_tree"
+                  id="menu_res_forma_pago" sequence="4"
+                  parent="menu_res_partner_account"
+        />
+        
+        <!-- Códigos postales -->
+        <record id="view_zip_code_tree" model="ir.ui.view">
+            <field name="name">view.zip.code.tree</field>
+            <field name="model">zip.code</field>
+            <field name="arch" type="xml">
+                <list string="Códigos postales" editable="top">
+                    <field name="name"/>
+                    <field name="border_stimulus"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="action_zip_code_tree" model="ir.actions.act_window">
+            <field name="name">Códigos postales</field>
+            <field name="res_model">zip.code</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_mode">list,form</field>
+            <field name="view_id" ref="view_zip_code_tree"/>
+        </record>
+
+        <menuitem action="action_zip_code_tree"
+                  id="menu_zip_code_tree" sequence="5"
+                  parent="menu_res_partner_account"
+        />
+
+        <!-- _Bancos -->
+        <record id="view_res_bank_tree" model="ir.ui.view">
+            <field name="name">view.res.bank.tree</field>
+            <field name="model">res.bank</field>
+            <field name="arch" type="xml">
+                <list string="Bancos" editable="top">
+                    <field name="name"/>
+                    <field name="bic"/>
+                    <field name="fax"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="action_res_bank_tree" model="ir.actions.act_window">
+            <field name="name">Bancos</field>
+            <field name="res_model">res.bank</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_mode">list,form</field>
+            <field name="view_id" ref="view_res_bank_tree"/>
+        </record>
+
+        <menuitem action="action_res_bank_tree"
+                  id="menu_res_bank_tree" sequence="5"
+                  parent="menu_res_partner_account"
+        />
+
+        <!-- Metodo de Pago del  SAT -->       
+        <record id="view_res_met_pago" model="ir.ui.view">
+            <field name="name">view.res.met.pago.form</field>
+            <field name="model">res.met.pago</field>
+            <field name="arch" type="xml">
+                <form string="Método de Pago">
+                    <sheet>
+                        <group>
+                            <separator string="Método de Pago" colspan="2"/>
+                            <field name="name" colspan="2"/>
+                            <field name="description" colspan="4"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_res_met_pago_tree" model="ir.ui.view">
+            <field name="name">view.res.met.pago.tree</field>
+            <field name="model">res.met.pago</field>
+            <field name="arch" type="xml">
+                <list string="Método de Pago" editable="top">
+                    <field name="name"/>
+                    <field name="description"/>
+                </list>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="view_res_met_pago_search">
+            <field name="name">view.res.met.pago.search</field>
+            <field name="model">res.met.pago</field>
+            <field name="arch" type="xml">
+                <search string="Busqueda Metodo de Pago">
+                    <field name="description" string="Descripción" filter_domain="['|', ('description', 'ilike', self), ('name', 'ilike', self)]"/>
+                    <field name="name"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="action_res_met_pago_tree" model="ir.actions.act_window">
+            <field name="name">Método de Pago</field>
+            <field name="res_model">res.met.pago</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="view_mode">list,form</field>
+            <field name="view_id" ref="view_res_met_pago_tree"/>
+        </record>
+
+        <menuitem action="action_res_met_pago_tree"
+                  id="menu_res_met_pago" sequence="5"
+                  parent="menu_res_partner_account"
+        />
+                       
+        <record model="ir.ui.view" id="view_partner_property_form_reg_fis_inh">
+            <field name="name">view.partner.property.form.reg.fis.inh</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="account.view_partner_property_form" />
+            <field name="type">form</field>
+            <field name="arch" type="xml" >
+                <field name="property_account_position_id" position="after">
+                    <field name="reg_fis_id" required="1" options="{'no_create': True, 'no_open': True}"/>
+                    <field name="uso_cfdi_id" options="{'no_create': True, 'no_open': True}"/>
+                    <field name="forma_pago_id" options="{'no_create': True, 'no_open': True}"/>
+                    <field name="met_pago_id" options="{'no_create': True, 'no_open': True}"/>
+                </field>
+                <!-- <group name="accounting_entries" position="attributes">
+                    <attribute name="groups">account.group_account_invoice</attribute>
+                </group> -->
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="res_partner_inherit_form_address_mex_view">
+            <field name="name">res.company.inherit.form.address.mex.view</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="base.view_partner_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='street2']" position="after">
+                   <div class="o_row o_address_format">
+                        <field name="l10n_mx_street3" class="o_address_state" placeholder="Casa"/>
+                        <field name="l10n_mx_street4" class="o_address_state" placeholder="Puerta"/>
+                    </div>
+                </xpath>
+                <xpath expr="//field[@name='zip']" position="after">
+                    <field name="l10n_mx_city2" placeholder="Localidad"/>
+                </xpath>
+                <xpath expr="//field[@name='street2']" position="attributes">
+                    <attribute name="placeholder">Colonia</attribute>
+                </xpath>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="res_partner_advance_payment_view">
+            <field name="name">res.partner.advance.payment.view</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="account.view_partner_property_form"/>
+            <field name="arch" type="xml">
+                <field name="property_account_receivable_id" position="after" >
+                    <field name="account_customer_advanced_id"/>
+                    <field name="account_supplier_advanced_id"/>
+                </field>
+                <field name="bank_ids" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </field>
+                <!-- <button name="%(base.action_res_partner_bank_account_form)d" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </button> -->
+                <!-- <field name="bank_ids" position="after">
+                    <button type="action" class="btn-link"
+                        name="%(base.action_res_partner_bank_account_form)d"
+                        context="{'search_default_partner_id': active_id, 'default_partner_id': active_id, 'form_view_ref': 'account.view_company_partner_bank_form'}"
+                        colspan="2">
+                        <field string="Cuenta(s) bancaria(s)" name="bank_account_count" widget="statinfo"/>
+                    </button>
+                </field> -->
+                <xpath expr="//page[@name='accounting']" position="inside">
+                    <group name="group_border_stimulus" string="Estimulo fronterizo">
+                        <field name="border_stimulus"/>
+                    </group>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</openerp>

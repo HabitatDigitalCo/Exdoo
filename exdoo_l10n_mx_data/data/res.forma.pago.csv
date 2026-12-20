@@ -1,0 +1,23 @@
+id,name,description,bancarizado,required_bank_account
+,01,Efectivo,0,0
+,02,Cheque nominativo,1,0
+,03,Transferencia electrónica de fondos,1,1
+,04,Tarjeta de crédito,1,0
+,05,Monedero electrónico,1,0
+,06,Dinero electrónico,1,0
+,08,Vales de despensa,0,0
+,12,Dación en pago,0,0
+,13,Pago por subrogación,0,0
+,14,Pago por consignación,0,0
+,15,Condonación,0,0
+,17,Compensación,0,0
+,23,Novación,0,0
+,24,Confusión,0,0
+,25,Remisión de deuda,0,0
+,26,Prescripción o caducidad,0,0
+,27,A satisfacción del acreedor,0,0
+,28,Tarjeta de débito,1,0
+,29,Tarjeta de servicios,1,0
+,30,Aplicación de anticipos,0,0
+,31,Intermediario pagos,0,0
+,99,Por definir,,

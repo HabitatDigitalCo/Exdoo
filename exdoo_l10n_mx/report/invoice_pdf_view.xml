@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- css -->
+        <template id="style33">
+            .header_{
+                background-color: #FFFFFF;
+                height: 110px;
+                width: 100%;
+                position: absolute;
+                top: 0px;
+                left: 0px;
+                border-bottom: 2px solid grey;
+                margin-bottom: 50px;
+<!--                 margin-left: 30px;
+                margin-right: 30px; -->
+            }
+            .footer_{
+                background-color: #FFFFFF;
+                height: 60px;
+                width: 100%;
+                position: absolute;
+                left: 0px;
+                color: #ffffff;
+                border-top: 2px solid grey;
+            }
+            .address {
+                color: black;
+                font-size: 12px;
+                float: right;
+                width: 45%;
+                text-align: right;
+                margin-right: 5%;
+                margin-top: 1px;
+            }
+            .text_header {
+                color: grey;
+                font-size: 12px;
+                float: right;
+                width: 35%;
+                text-align: right;
+                margin-right: 5%;
+                margin-top: 20px;
+            }
+            .txt_web {
+                width: 50%;
+                float: left;
+                color: grey;
+                font-size: 11px;
+                margin-left: 10px;
+                margin-top: 20px;
+                text-align: center;
+            }
+            .txt_email {
+                color: grey;
+                font-size: 12px;
+                float: right;
+                width: 30%;
+                text-align: center;
+                margin-top: 20px;
+            }
+            .pagination {
+                color: grey;
+                font-size: 11px;
+                width: 35%;
+                float: left;
+                text-align: right;
+            }
+            .logo{
+                float: left;
+                width: 25%;
+                height: 50px;
+                margin-left: 30px;
+                margin-top: 25px;
+            }
+            #emisor {
+                font-size: 10px;
+                width: 46%;
+                float: left;
+                overflow: auto;
+                margin-left: 20px;
+                margin-top: 10px;
+            }
+            #receptor {
+                font-size: 10px;
+                width: 46%;
+                float: right;
+                overflow: auto;
+                margin-right: 25px;
+                margin-top: 10px;
+            }
+            #headers-inv {
+                font-size: 10px;
+                height: 15px;
+                width: 95%;
+                float: left;
+                background-color: #F5F5F5;
+                margin-top: 20px;
+                margin-bottom: 10px;
+                margin-left: 20px;
+                <!-- border-bottom: 1px solid gray; -->
+            }
+            #shippment_address {
+                font-size: 10px;
+                width: 95%;
+                float: left;
+                margin-top: 5px;
+                margin-left: 20px;
+            }
+            #incoterm {
+                font-size: 10px;
+                width: 45%;
+                float: right;
+                margin-top: 5px;
+                margin-right: 20px;
+            }
+            .line_inv {
+                float: left;
+                width: 95%;
+                overflow: auto;
+                margin-bottom: 5px;
+                border-bottom: 1px inset grey;
+                font-size: 9px;
+                color: #1a1a1a;
+                margin-left: 20px;
+            }
+            .txt_white {
+                color: white;
+            }
+            .text_white {
+                color: white;
+            }
+            #folio {
+                font-size: 12px;
+                width: 45%;
+                float: left;
+                overflow: auto;
+                background-color: #F5F5F5;
+                text-align: left;
+                margin-left: 20px;
+            }
+            #sat{
+                font-size: 10px;
+                width: 95%;
+                clear: left;
+                float: left;
+                margin-top: 10px;
+                margin-left: 20px;
+            }
+
+            #promissory-inv {
+                width: 60%;
+                margin-left: 20px;
+                margin-top: 10px;
+                font-size: 8px;
+                float: left;
+                text-align: justify;
+            }
+            #sign
+            {
+                width: 35%;
+                font-size: 11px;
+                float: left;
+                text-align: center;
+                margin-top: 30px;
+                margin-left: 10px;
+            }
+            #data-sat{
+                font-size: 9px;
+                width: 95%;
+                float: left;
+                margin-left: 20px;
+            }
+            #sellos {
+                font-size: 8px;
+                width: 95%;
+                float: left;
+                overflow: auto;
+                margin-left: 20px;
+                margin-top: 5px;
+                text-align: left;
+            }
+            #sellos *{
+              scrollbar-width: none;
+              overflow-x: hidden;
+            }
+            #pagare{
+                font-size: 9px;
+                width: 95%;
+                clear: left;
+                float: left;
+                margin-top: 10px;
+                margin-left: 20px;
+            }
+            .head-incoterm {
+                height:20px;
+                border-radius: 5px;
+                background-color:#dcdde1;
+                color:#525453; 
+                padding:2px
+            }
+            .head-waybill {
+                height: 20px;
+                border-radius: 5px;
+                background-color: #dcdde1;
+                color: #525453; 
+                padding: 2px;
+            }
+            .head-waybill_car {
+                height: 30px;
+                border-radius: 5px;
+                background-color: #dcdde1;
+                color: #525453; 
+                padding: 2px;
+            }
+        </template>
+        
+        <template id="external_layout_experts">
+        <style type="text/css">
+                <t t-call="exdoo_l10n_mx.style33"/>
+        </style>
+
+        <div class="header" style="margin:30px">
+            <div class="row" style="padding-top: 25px;font-size: 13px;height: 180px;">
+                <t t-set="company" t-value="o.company_id"/>
+                <t t-set="xml_data" t-value="o.get_xml_data()"/>
+                <div class="col-4" style="color:#525453;">
+                    <div class="row row-cols-1">
+                      <div class="col">
+                        <b><span style="color:black;" t-field="company.name"/></b><br/>
+                        <span>RFC: </span> <b><span style="color:black" t-field="company.vat"/></b><br/><br/>
+                        <div style="font-size: 10px;">
+                            <span>Dirección: </span> <b><span style="color:black" t-esc="o.get_address()"/></b><br/><br/>
+                            Régimen fiscal: <b><span style="color:black" t-field="company.partner_id.reg_fis_id.name"/>
+                            <span style="color:black;">-</span><span style="color:black" t-field="company.partner_id.reg_fis_id.description"/> </b><br/>
+                            Número de certificado: <b><span style="color:black;" t-esc="xml_data['certificate_sat']"/></b>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+                <div class="col-2" style="color:#525453;display: flex;align-items: center; margin-left:20px;">
+                    <div style=" text-align:center; width:100%;">
+                        <img t-if="company.logo" t-att-src="image_data_uri(company.logo)" style="max-height: 100px; max-width:100%;" alt="Logo"/>
+                    </div>
+                </div>
+                <div class="col-6" style="display: flex;justify-content: center;align-items: center; margin-left: 5px;">
+                    <div class="row" align="center">
+                        <!-- Se quito esta forma ya que el navegador en automatico añade bordes al ser una tabla
+                            Usando div's ya no agrega el borde en automatico pero dejo esto por si fallará lo mio-->
+
+                        <!-- <table name="CFDI" width="85%" style="font-size:13px;">
+                            Si es una factura
+                            <t t-if="o.move_type != 'in_refund' and o.move_type != 'out_refund'">
+                                <tr style="height:20px;">
+                                    <th style="border-collapse: separate;border-spacing: 10px;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;text-align:center;height:20px; " colspan="2"><b>CFDI de Ingreso</b></th>
+                                </tr>
+                            </t>
+                            Si es una NC
+                            <t t-if="o.move_type == 'in_refund' or o.move_type == 'out_refund'">
+                                <tr style="height:20px;">
+                                    <th style="border-collapse: separate;border-spacing: 10;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;text-align:center;height:20px; " colspan="2"><b>CFDI de Egreso</b></th>
+                                </tr>
+                            </t>
+                            <tr >
+                                <td>
+                                    <span style="color:#525453;font-size: 10px;">Serie</span><br/>
+                                    <span t-field="o.sequence_prefix"/>
+                                </td>
+                                <td>
+                                    <span style="color:#525453;font-size: 10px;">Folio</span><br/>
+                                    <span t-field="o.name"/>
+                                </td>
+                            </tr>
+                            <tr >
+                                <td>
+                                    <span style="color:#525453;font-size: 10px;">Lugar de emisión</span><br/>
+                                    <span t-esc="xml_data['lugar_expedicion']"/>
+                                </td>
+                                <td>
+                                    <span style="color:#525453;font-size: 10px;">Fecha y hora de emisión</span><br/>
+                                    <span t-field="o.invoice_datetime"/>
+                                </td>
+                            </tr>
+                        </table> -->
+                        <div id="CFDI" style="height:18px; border-radius: 5px; background-color:#dcdde1; padding:3px">
+                            <!-- Si es una factura -->
+                            <t t-if="(o.move_type != 'in_refund' and o.move_type != 'out_refund')">
+                                <!-- Si proviene de Carta Porte-->
+                                <!-- Cambiamos la condición solo tomando la parte de traslado porque también se activa para cuando se utiliza Carta Porte-->
+                                <t t-if="o.transfer_inv == True">
+                                    <tr style="height:20px;">
+                                        <th style="border-collapse: separate;border-spacing: 10;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;text-align:center;height:20px;" colspan="2"><b>CFDI de Traslado</b></th>
+                                    </tr>
+                                </t>
+                                <!-- Factura normal-->
+                                <t t-if="o.transfer_inv == False">
+                                    <tr style="height:20px;">
+                                        <th style="border-collapse: separate;border-spacing: 10;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;text-align:center;height:20px;" colspan="2"><b>CFDI de Ingreso</b></th>
+                                    </tr>
+                                </t>
+                            </t>
+                            <!-- Si es una NC -->
+                            <t t-if="o.move_type == 'in_refund' or o.move_type == 'out_refund'">
+                                <div style="height:20px;">
+                                    <span style="border-collapse: separate;border-spacing: 10px;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;text-align:center;height:20px; " colspan="2"><b>CFDI de Egreso</b></span>
+                                </div>
+                            </t>
+                            <div>
+                                <div style="float:left; text-align: left; width:60%;">
+                                    <div style="margin-bottom: 10px;">
+                                        <span style="color:#525453;font-size: 10px;">Serie</span><br/>
+                                        <span style="color: #444444;" t-field="o.sequence_prefix"/>
+                                    </div>
+                                    <div style="float:left; text-align: left; width:40%;">
+                                        <span style="color:#525453;font-size: 10px; text-align: left;">Lugar de emisión</span><br/>
+                                        <span style="color: #444444;" t-esc="xml_data['lugar_expedicion']"/>
+                                    </div>
+                                </div>
+                                <div style="flex: 1; text-align: left;">
+                                    <div style="margin-bottom: 10px;">
+                                        <span style="color:#525453;font-size: 10px;">Folio</span><br/>
+                                        <span style="color: #444444;" t-field="o.name"/>
+                                    </div>
+                                    <div>
+                                        <span style="color:#525453;font-size: 10px;">Fecha y hora de emisión</span><br/>
+                                        <span style="color: #444444;" t-field="o.invoice_datetime"/>
+                                    </div>
+                                </div>
+                            </div>                                                        
+                        </div>                        
+                    </div>
+                </div>
+            </div> 
+        </div>
+
+        <div class="article o_report_layout_standard" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
+              <t t-call="web.address_layout"/>
+              <!-- A partir de odoo15 la directiva t-raw ya es obsoleta, por lo que se recomienda usar t-out
+              <t t-raw="0"/>      -->
+              <t t-out="0"/>
+        </div>
+
+        <div class="footer o_standard_footer" style="font-size: 12px;">
+            <div class="text-muted col-md-3 offset-md-3" style="text-align: center; width:100%; margin-top: 10px;">Este documento es una representación impresa de un CFDI
+                    <t t-if="o.cfdi_version">
+                        versión <span t-esc="o.cfdi_version"/>
+                    </t>
+            </div>
+            <div class="text-center col-md-3 offset-md-3">
+                <div t-if="report_type == 'pdf'" class="text-muted" style="text-align: right;">
+                    Página: <span class="page"/> de <span class="topage"/>
+                </div>
+            </div>
+        </div>
+        </template>
+
+        <!-- Report template -->
+        <template id="invoice_pdf">
+            <t t-set="o" t-value="o.sudo()" />
+            <!-- web/views/report_templates -->
+            <t t-call="exdoo_l10n_mx.external_layout_experts">
+                <!-- page -->
+                <div class="page">
+                    <style type="text/css">
+                        <t t-call="exdoo_l10n_mx.style33"/>
+                    </style>
+                    <br/>
+                    <t t-if="o and 'out_invoice' in o.move_type">
+                        <div id="folio">
+                            <span><b>Factura: </b><span style="color: #444444;" t-field="o.name"/></span>
+                        </div>
+                    </t>
+                    <t t-if="o and 'out_refund' in o.move_type">
+                        <div id="folio">
+                            <span><b>Nota de crédito: </b><span style="color: #444444;" t-field="o.name" /></span>
+                        </div>
+                    </t>
+                    <br />
+                    <t t-set="xml_partner_data" t-value="o.sudo().get_partner_xml_data()" />
+                    <div id="emisor" style="width:95%;" class="container-fluid">
+                        <div class="row">
+                            <div class="col-9" id="table-1">
+                                <div class="info-box" style="width:95%; " cellspacing="20" border="1">                                    
+                                    <div style="text-align: center; border-collapse: separate;border-spacing: 10;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;color:#525453;">Información del cliente
+                                    </div>                                    
+                                    <div class="partner-name">
+                                        <td>
+                                            <t t-if="o.sign">
+                                                <!-- Nombre de cliente -->
+                                                <span style="color: #444444;" t-esc="xml_partner_data['partner_name']"/><br/>
+                                                <!-- <t t-if="o.cfdi_partner_id.type == 'invoice'">
+                                                    <span style="color: #444444;" t-field="o.cfdi_partner_id.parent_id.name" />
+
+                                                </t>
+                                                <t t-if="o.cfdi_partner_id.type == 'contact'">
+                                                    <span style="color: #444444;" t-field="o.cfdi_partner_id.name" /><br/>
+                                                </t> -->
+                                            </t>
+                                            <t t-if=" not o.sign">
+                                                <!-- Nombre de cliente -->
+                                                <t t-if="o.partner_id.type == 'invoice'">
+                                                    <span style="color: #444444;" t-field="o.partner_id.parent_id.name" /><br/>
+                                                </t>
+                                                <t t-if="o.partner_id.type == 'contact'">
+                                                    <span style="color: #444444;" t-field="o.partner_id.name" /><br/>
+                                                </t>
+                                            </t>
+                                        </td>
+                                    </div>
+                                    <div class="partner-rfc">
+                                        <td>
+                                            <!-- RFC -->
+                                            <span style="color:#525453;">RFC </span><b>
+                                            <t t-esc="xml_partner_data['partner_vat']"/></b><br/>
+                                        </td>
+                                    </div>
+                                    <div class="partner-cfdi">
+                                        <td>
+                                            <!-- Regimen fiscal -->
+                                            <t t-if="o.sudo().cfdi_version == '4.0'">
+                                                <t t-if="o.sign">
+                                                    <span><b>Régimen Fiscal: </b></span><span style="color:#525453;font-size: 10px;" t-esc="xml_partner_data['partner_reg_fis']"/><br/>
+
+                                                    <!-- <span style="color:#525453;font-size: 10px;" t-esc="o.cfdi_partner_id.reg_fis_id.name"/><span style="color:#525453;font-size: 10px;"> - </span><span t-esc="o.cfdi_partner_id.reg_fis_id.description" style="color:#525453;font-size: 10px;"/><br/> -->
+                                                </t>
+                                                <t t-else="">
+                                                    <span><b>Régimen Fiscal </b></span><span style="color:#525453;font-size: 10px;" t-esc="o.partner_id.reg_fis_id.name"/><span style="color:#525453;font-size: 10px;"> - </span><span t-esc="o.partner_id.reg_fis_id.description" style="color:#525453;font-size: 10px;"/><br/>
+                                                </t>                                     
+                                            </t>
+                                        </td>
+                                    </div>
+                                    <t t-if="not o.sudo().auto_invoice_cfdi">
+                                        <div class="partner-address">
+                                            <td>
+                                                <!-- Dirección -->
+                                                <span style="color:#525453;">Dirección: </span><b><t t-esc="o.sudo().get_address_partner()"/></b><br/>
+                                            </td>
+                                        </div>
+                                    </t>
+                                    <div class="partner-fiscal">                                        
+                                        <td>
+                                            <!-- Domicilio fiscal -->
+                                            <t t-if="o.sign">
+                                                <span><b>Domicilio fiscal</b></span><br/>
+                                                <span style="color:#525453;font-size: 10px;" t-esc="xml_partner_data['partner_zip']"/>
+                                            </t>
+                                        </td>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-3" id="table-2">
+                                
+                                <div class="sat-box" style="width:100%;" cellspacing="20" border="1">
+                                    <div class="sat-header" style="width:100%;">
+                                        <div colspan="2" style="text-align: center; border-collapse: separate;border-spacing: 10;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;color:#525453;"><span style="text-align: center; color:#525453;font-size:10px;">Información SAT</span>
+                                        </div>
+                                    </div>
+                                    <div class="sat-content" style="width:100%;">
+                                        <div style="float:left; text-align: left; width:70%; ">
+                                            <!-- Uso del CFDI -->
+                                            <span style="font-size:10px;color:#525453">Uso del cfdi</span><br/>
+                                            <span style="color: #444444;" t-field="o.sudo().uso_cfdi_id"/>
+                                        </div>
+                                        <div class="exportación" style="float:right; text-align: left; width:30%; ">
+                                            <!-- Exportación -->
+                                            <span style="font-size:10px;color:#525453">Exportación</span><br/>
+                                            <span style="color: #444444;" t-field="o.sudo().cfdi_export"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dirección de entrega-->
+                    <t t-if="o.sudo().get_partner_shipping()">
+                        <t t-if="o.sudo().partner_shipping_id">
+                            <div id="shippment_address">
+                                <span>
+                                    <!-- Se quito esta forma ya que el navegador en automatico añade bordes al ser una tabla
+                                        Usando div's ya no agrega el borde en automatico pero dejo esto por si fallará lo mio-->
+                                    <!-- <table style="width:100%;">
+                                        <tr>
+                                            <th style="border-collapse: separate;border-spacing: 10;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;color:#525453; ">
+                                                <span><b>Dirección de entrega:</b></span><br/>
+                                            </th>
+                                        </tr>
+                                    </table> -->
+                                    <div id="shipping" style="width:100%;">                                        
+                                        <div id="shipping_address" style="text-align: center; border-collapse: separate;border-spacing: 10;border-radius: 5px;-moz-border-radius: 20px;padding: 2px;background-color:#dcdde1;">
+                                            <span><b>Dirección de entrega:</b></span><br/>
+                                        </div>
+                                    </div>                                    
+                                    <span style="text-decoration: underline; color: #444444;" t-field="o.partner_shipping_id.name" /><br/>
+                                    <span style="color: #444444;" t-field="o.sudo().partner_shipping_id.street" />
+                                    <span style="color: #444444;" t-field="o.sudo().partner_shipping_id.l10n_mx_street3"/>
+                                    <t style="color: #444444;" t-if="o.sudo().partner_shipping_id.l10n_mx_street4">Int. <span style="color: #444444;" t-field="o.sudo().partner_shipping_id.l10n_mx_street4"/></t>
+                                    <span style="color: #444444;" t-field="o.sudo().partner_shipping_id.street2" />
+                                    <span> C.P.</span><span style="color: #444444;" t-field="o.sudo().partner_shipping_id.zip" />
+                                    <span style="color: #444444;" t-field="o.sudo().partner_shipping_id.city" /> <span style="color: #444444;" t-field="o.sudo().partner_shipping_id.state_id.name" />
+                                    <span style="color: #444444;" t-field="o.sudo().partner_shipping_id.country_id.name" />
+                                    <t-if style="color: #444444;" t-if="o.sudo().partner_shipping_id.phone"><span>Tel: </span><span style="color: #444444;" t-field="o.sudo().partner_shipping_id.phone" />
+                                </t-if>
+                                </span>
+                            </div>
+                        </t>
+                    </t>
+
+                    <!-- Headers  -->
+                    <div id="headers-inv" style="height:20px; border-radius: 5px; background-color:#dcdde1; color:#525453; padding:2px">
+                        <div style="float:left; text-align: center; width:8%; ">Código</div>
+                        <div style="float:left; text-align: center; width:6%; ">Clave SAT</div>
+                        <div style="float:left; text-align: center; width:10%; ">Clave unidad</div>
+                        <div style="float:left; text-align: center; width:34%; ">Descripción</div>
+                        <div style="float:left; text-align: center; width:10%; ">Valor unitario</div>
+                        <div style="float:left; text-align: center; width:6%; ">Cantidad</div>
+                        <div style="float:left; text-align: center; width:6%; ">UdM</div>
+                        <div style="float:left; text-align: center; width:10%; ">Sub total</div>
+                        <div style="float:left; text-align: center; width:10%; ">Descuento %</div>
+                    </div>
+
+                    <!-- Líneas -->
+                    <div id="invoice_lines">
+                        <t t-foreach="o.sudo().get_invoice_line()" t-as="l">
+                            <div t-if="l.get('display_type') not in ('line_note','line_section')" class="line_inv">
+                                <div style="float:left; text-align: center; width:8%; color: #444444;"><span class="txt_white">.</span><span t-esc="l.get('default_code')"/></div>
+                                <div style="float:left; text-align: center; width:6%; color: #444444;"><span class="txt_white">.</span><span t-esc="l.get('claveserv_name')"/><span class="text_white">.</span></div>
+                                <div style="float:left; text-align: center; width:10%; color: #444444;"><span class="txt_white">.</span><span t-esc="l.get('claveuni_clave')"/><span class="text_white">.</span></div>
+                                <div style="float:left; text-align: left; width:34% ; color: #444444;">
+                                    <span t-esc="l.get('description')"/>
+                                    <span t-esc="l.get('pedimento')"/>
+                                    <span t-esc="l.get('brand')"/>
+                                    <span t-esc="l.get('predial')"/>
+                                    <br/>
+                                </div>
+                                <div style="float:left; text-align: center; width:10%; color: #444444;"><span t-esc="o.currency_id.symbol"/>
+                                    <span class="txt_white">_________</span><span t-esc="l.get('price_unit')"/></div>
+                                <div style="float:left; text-align: center; width:6%; color: #444444;"><span t-esc="l.get('quantity')"/></div>
+                                <div style="float:left; text-align: center; width:6%; color: #444444;"><span t-esc="l.get('uom_name')"/></div>
+                                <div style="float:left; text-align: center; width:10%; color: #444444;"><span t-esc="o.currency_id.symbol"/>
+                                    <span class="txt_white">________</span><span t-esc="l['price_subtotal']"/></div>
+                                <div style="float:left; text-align: center; width:10%; color: #444444;"> <!-- <span t-esc="o.currency_id.symbol"/> -->
+                                    <span class="txt_white">___________</span><span t-esc="l.get('discount')"/></div><br/>
+                                <div style="float:left; text-align: left; width:60%; border-top:1px outset grey;">
+                                    <span style="font-size:9px"><b>Traslado<![CDATA[&nbsp;&nbsp;&nbsp;&nbsp;]]></b></span>
+                                    <t t-if="l.get('description_pack')">
+                                        <span style="font-size: 8px; color: #444444;" t-esc="l.get('description_pack')"/><br/>
+                                    </t>
+                                    <t t-foreach="l.get('taxs')" t-as="tax">
+                                        <span style="font-size: 8px; color: #444444;" t-esc="tax.replace(' ',u'\xa0')"/><br/>
+                                    </t>
+                                </div>
+                            </div>
+                            <div t-if="l.get('display_type') == 'line_note'" class="line_inv" >
+                                <div style="font-weight:bold;float:left; width:100%;">
+                                    <t t-esc="l.get('description')"/>
+                                    <t t-esc="l.get('pedimento')"/>
+                                    <t t-esc="l.get('brand')"/>
+                                </div>
+                            </div>
+                            <div t-if="l.get('display_type') == 'line_section'" class="line_inv">
+                                <div style="font-weight:bold;float:left; width:100%;background-color: #F5F5F5; font-weight:bold;" >
+                                    <t t-esc="l.get('description')"/>
+                                    <t t-esc="l.get('pedimento')"/>
+                                    <t t-esc="l.get('brand')"/>
+                                </div>
+                            </div>
+                            <br/>
+                        </t>
+                    </div>
+
+                    <!-- subtotal -->
+                    <div style="float: left; width: 95%; margin-left: 20px; font-size: 10px;">
+                        <div style="float: left; text-align: right; width:50%;"><span class="txt_white">.</span></div>
+                        <div style="float: left; text-align: right; width:40%; color: #444444;"><span>Sub-Total $</span></div>
+                        <div style="float: left; text-align: right; width:10%; color: #444444;"><![CDATA[&nbsp;&nbsp;&nbsp;&nbsp;]]><span t-esc="o.sudo().get_subtotal()" /></div>
+                    </div><br/>
+                    <!-- taxes -->
+                    <div style="float: left; clear: right; width: 95%; margin-left: 20px; font-size: 10px; color:#4444444;">
+                        <!-- <t t-set="tax_totals" t-value="o.tax_totals"/> -->
+                        <t t-foreach="o.sudo().get_amount_tax_with_amount_base()" t-as="tax_data">
+                            <div style="float: left; text-align: right; width:50%; "><span class="txt_white">.</span></div>
+                            <div style="float: left; text-align: right; width:40%; ">
+                                <span t-esc="tax_data.get('tax_group_name')"/> Trasladado $
+                            </div>
+                            <div style="float: left; text-align: right; width:10%; color:#444444;"><![CDATA[&nbsp;&nbsp;&nbsp;&nbsp;]]><span t-esc="tax_data.get('tax_group_amount')"/></div>
+                        </t>
+                        <t t-if="o.sudo().get_local_taxes()">
+                            <t t-if="o.local_tax in ('tax_deductions','tax_deductions_pdf')">
+                                <div style="float: left; text-align: right; width:50%; color:#444444;">
+                                    <span class="txt_white">.</span>
+                                </div>
+                                <div style="float: left; text-align: right; width:40%; color:#444444;">
+                                    <span t-field="o.company_id.local_tax_name"/>$
+                                </div>
+                                <div style="float: left; text-align: right; width:10%; color:#444444;">
+                                    <span t-field="o.taxes_ivc"/>
+                                </div>
+                                <div style="float: left; text-align: right; width:50%; color:#444444;">
+                                    <span class="txt_white">.</span>
+                                </div>
+                                <div style="float: left; text-align: right; width:40%; color:#444444;">
+                                    <span t-field="o.company_id.local_tax_name2"/>$
+                                </div>
+                                <div style="float: left; text-align: right; width:10%; color:#444444;">
+                                    <span t-field="o.taxes_uni"/>
+                                </div>
+                                <div style="float: left; text-align: right; width:50%; color:#444444;">
+                                    <span class="txt_white">.</span>
+                                </div>
+                                <div style="float: left; text-align: right; width:40%; color:#444444;">
+                                    <span t-field="o.company_id.local_tax_name3"/>$
+                                </div>
+                                <div style="float: left; text-align: right; width:10%; color:#444444;">
+                                    <span t-field="o.taxes_cecop"/>
+                                </div>
+                                <div style="float: left; text-align: right; width:50%; color:#444444;">
+                                    <span class="txt_white">.</span>
+                                </div>
+                                <div style="float: left; text-align: right; width:40%; color:#444444;">
+                                    <span t-field="o.company_id.local_tax_name4"/>$
+                                </div>
+                                <div style="float: left; text-align: right; width:10%; color:#444444;">
+                                    <span t-field="o.taxes_fie"/>
+                                </div>
+                            </t>
+                        </t>
+                    </div>
+                    <!-- Terminos y condiciones -->
+                    <div t-if="o.company_id.print_narration and o.narration" style="float: left; clear: left; width: 40%; margin-left: 20px; font-size: 10px; border-radius: 5px; background-color:#dcdde1;">
+                        <t t-esc="o.narration"/>
+                    </div>
+                    <!-- Cantidad con letra -->
+                    <div id="sat" style="text-align:center;">
+                        <span><b>IMPORTE CON LETRA: </b></span>
+                        <span style="color:#525453;" t-esc="o.sudo().get_cantidad_letra().upper()"/>
+                    </div>
+                    <!-- total -->
+                    <div style="float: left; clear: right; width: 95%; margin-left: 20px; background-color:#dcdde1; margin-top:10px; border-radius: 5px; font-size:18px; font-weight: lighter; margin-bottom:0px;">
+                        <div style="float: left; text-align: right; width:65%;"><span style="color:#dcdde1;">.</span></div>
+                        <div style="float: left; text-align: right; width:10%; color:#555555;"><span>Total:</span></div>
+                        <div style="float: left; text-align: right; width:9%; color:#555555;"><![CDATA[&nbsp;&nbsp;]]><span t-esc="o.currency_id.name"/></div>
+                        <div style="float: left; text-align: center; width:16%; color:#555555; font-weight: bold;"><![CDATA[&nbsp;]]><span t-esc="o.get_total()" /></div>
+                    </div>
+
+                     <!-- Cuenta bancarias -->
+                    <t t-if="o.company_id.company_bank_text">
+                        <div id="sat">
+                            <span style="float:left; font-size:11px; font-weight:bold width:100%; margin-top:0px;"><b>Cuentas para depósito: </b></span><br/>
+                            <span style="float:left; font-size:10px; text-align: left; width:100%; color:#525453;" t-field="o.company_id.company_bank_text" />
+                        </div>
+                    </t>
+
+                    <!-- <t t-if="o.sign"> -->
+                    <t t-if="(o.state == 'draft' or o.state == 'posted') or o.sign">    
+                        <!-- Datos de facturacion -->
+                        <div id="sat_headers" style="font-size:10px; float:left; width:95%; margin-top:20px; margin-left:20px;">
+                            <t t-set="xml_data" t-value="o.get_xml_data()" />
+                            <div style="float:left; text-align: left; width:45%; font-size:11px;font-weight:bold">Método de pago</div>
+                            <div style="float:left; text-align: left; width:39%; font-size:11px;font-weight:bold">Forma de pago</div>
+                            <div style="float:left; text-align: left; width:16%; font-size:11px;font-weight:bold">Tipo de Cambio</div>
+                        </div>
+                        <div id="sat_rows" style="font-size:10px; float:left; width:95%; margin-left:20px; color:#525453;">
+                            <div style="float:left; text-align: left; width:45%;"><span t-esc="o.met_pago_id.name"/><span>-</span><span t-field="o.met_pago_id.description"/></div>
+                            <div style="float:left; text-align: left; width:39%;"><span t-field="o.forma_pago_id.name"/><span>-</span><span t-field="o.forma_pago_id.description"/></div>
+                            <div style="float:left; text-align: left; width:16;"><span t-esc="o.currency_id.with_context(date=o.invoice_datetime).inverse_rate"/></div>
+                        </div>
+
+                        <div id="sat_headers" style="font-size:10px; float:left; width:95%; margin-top:20px; margin-left:20px;">
+                            <div style="float:left; text-align: left; width:45%; font-size:11px;font-weight:bold">Vendedor</div>
+                            <div style="float:left; text-align: left; width:39%; font-size:11px;font-weight:bold">Plazo de pago</div>
+                            <div style="float:left; text-align: left; width:16%; font-size:11px;font-weight:bold">Vencimiento</div>
+                        </div>
+                        <div id="sat_rows" style="font-size:10px; float:left; width:95%; margin-left:20px; color:#525453;">
+                            <div style="float:left; text-align: left; width:45%;"><span class="txt_white">.</span><span t-field="o.sudo().invoice_user_id"/></div>
+                            <div style="float:left; text-align: left; width:39%;"><span class="txt_white">.</span><span t-field="o.sudo().invoice_payment_term_id"/></div>
+                            <div style="float:left; text-align: left; width:16;"><span class="txt_white">.</span><span t-if="o.company_id.show_date_due" t-field="o.invoice_date_due"/></div>
+                        </div>
+
+                        <div id="sat_headers" style="font-size:10px; float:left; width:95%; margin-top:20px; margin-left:20px;">
+                            <div style="float:left; text-align: left; width:45%; font-size:11px;font-weight:bold">UUID relacionado</div>
+                            <div style="float:left; text-align: left; width:39%; font-size:11px;font-weight:bold">Tipo de relación</div>
+                        </div>
+                        <div id="sat_rows" style="font-size:10px; float:left; width:95%; margin-left:20px; color:#525453;">
+                            <div style="float:left; text-align: left; width:45%;">
+                                <span class="txt_white">.</span>
+                                <t t-foreach="o.invoice_manual_rel_ids" t-as="uuid_rel">
+                                    <span t-esc="uuid_rel.uuid"/><br/>
+                                </t>
+                                <t t-foreach="o.sudo().inv_cfdi_rel_ids" t-as="advanced_uuid_rel">
+                                    <span t-esc="advanced_uuid_rel.uuid_rel_inv"/><br/>
+                                </t>
+                            </div>
+                            <div style="float:left; text-align: left; width:39%;"><span class="txt_white">.</span><span t-field="o.cfdi_type_rel"/><br/></div>
+                        </div>                        
+                    </t>
+
+                    <t t-if="o.sign">
+                        <!-- Separación de datos -->
+                        <div id="blank_space" style="float:left; width:95%; height:100px; margin-top:20px; margin-left:20px;"/>
+
+                        <!-- Condiciones -->
+                        <t t-set="xml_data" t-value="o.sudo().get_xml_data()" />
+                        <div id="sellos" style="font-size:10px max-height: 20px; color:#525453;">
+                            <!-- Separador -->
+                            <div style="width:100%; height:5px; border-top: 1px outset grey;"/>
+                            <!-- Codigo QR -->
+                            <div style="float:left; width:15%;">
+                                <img t-attf-src="data:image/*;base64,{{o.create_qrcode()}}" style="width: 100%;"/>
+                            </div>
+                            <!-- Info -->
+                            <div style="float:left; width:85%; font-size:9px;" >
+                                <div id="top-info" style="float:left; width:50%; padding-right:5px; padding-left:5px;">
+                                    <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">Folio fiscal</div>
+                                    <span style="padding-top:5px; font-weight:bold; color:black;" t-esc="xml_data['uuid']"/><br/>
+                                    <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">RFC proveedor de certificación</div>
+                                    <span style="margin:2px;" t-esc="xml_data['rfc_pac']"/><br/>
+                                    <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">Cadena original del timbre</div>
+                                    <span style="font-size: 8px; text-align: justify;" t-field="o.cfdi_cadena_original"/>
+                                </div>
+                                <div id="middle-info" style="float:left; width:25%; padding-right:5px; padding-left:5px;">
+                                     <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">Número de certificado SAT</div>
+                                     <span t-esc="xml_data['certificate_sat']"/>
+                                     <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">Sello digital del SAT</div>
+                                     <span style="font-size:8px;" t-esc="xml_data['cfdi_sello']"/>
+                                </div>
+                                <div id="end-info" style="float:left; width:25%; padding-right:5px; padding-left:5px;">
+                                     <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">Fecha y hora de certificación</div>
+                                     <span t-esc="xml_data['date_sign']"/>
+                                     <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">Sello digital del CFDI</div>
+                                     <span style="font-size:8px;" t-esc="xml_data['cfdi_sellocfd']"/>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+
+                    <!-- Pagaré -->
+                    <t t-if="o.sudo().company_id.promisory">
+                        <div id="pagare">
+                            <!-- <span t-raw="o.sudo().get_promisory_text()"/> -->
+                            <span t-out="o.sudo().get_promisory_text()"/>
+                        </div>
+                    </t>
+
+                    <!-- fin CCE -->
+                    <t t-if="o.get_invoice_cce()">
+                        <p style="page-break-before:always;">&#160;</p>
+                        <br/>
+                        <div id="sat">
+                            <div class="head-incoterm"><b>Complemento de Comercio Exterior:</b></div>
+                            <br/>
+                            <span style="width:40%;">
+                                    <span style="width:50%; float:left; text-align: left;"><b>Tipo de operación:&#160;</b>(2) Exportación</span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Clave del pedimento:&#160;</b>(A1) IMPORTACIÓN O EXPORTACIÓN DEFINITIVA</span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Certificado de origen:&#160;</b>(0) No funge como certificado de origen</span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>INCOTERM:&#160;</b>(<span t-field="o.incoterm_sat.name"/>) <span t-field="o.incoterm_sat.description"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Subdivisión:&#160;</b>(0) No tiene subdivisión.</span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Tipo de cambio:&#160;</b><span t-esc="o.get_currency_pdf()"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Total en <span t-field="o.currency_id.name"/>:&#160;</b><span t-field="o.amount_untaxed"/></span>
+                            </span>
+                        </div>
+                        <br/>
+                            <div id="sat">
+                                <div class="head-incoterm"><b>Emisor</b></div>
+                                <br/>
+                                <div style="width:100%;">
+                                    <div>
+                                        <b>Domicilio:</b>
+
+                                    </div>
+                                    <div style="width:100%;">
+
+                                        <span t-field="o.company_id.partner_id.street"/> <span t-field="o.company_id.partner_id.street2"/> C.P. <span t-field="o.company_id.partner_id.zip"/><br/>
+                                        <span t-field="o.company_id.partner_id.l10n_mx_street3"/> <span t-field="o.company_id.partner_id.l10n_mx_street4"/> <br/>
+                                        <span t-field="o.company_id.partner_id.street2"/>, <span t-field="o.company_id.city"/>, <span t-field="o.company_id.partner_id.l10n_mx_city2"/><br/>
+                                        <span t-field="o.company_id.partner_id.city"/> <span t-field="o.company_id.partner_id.state_id.name"/> <span t-field="o.company_id.partner_id.country_id.name"/><br/>
+
+                                    </div>
+                                </div>
+                            </div>
+                        <t t-if="o.sign">
+                            <div id="sat">
+                                <div class="head-incoterm"><b><span style="text-align:center;margin auto;">Receptor</span></b></div>
+                                <br/>
+                                <div style="width:100%;">
+                                    <div><b>Domicilio:</b></div>
+                                    <div style="width:100%;">
+
+
+                                        <t t-if="o.cfdi_partner_id.type == 'invoice'">
+                                            <span t-field="o.cfdi_partner_id.parent_id.name" /><br/>
+                                        </t>
+                                        <t t-if="o.cfdi_partner_id.type == 'contact'">
+                                            <span t-field="o.cfdi_partner_id.name" /><br/>
+                                        </t>
+                                        <span t-field="o.cfdi_partner_id.street" > </span> <span t-field="o.cfdi_partner_id.l10n_mx_street3"/>
+                                        <t t-if="o.cfdi_partner_id.l10n_mx_street4">
+                                            Int. <span t-field="o.cfdi_partner_id.l10n_mx_street4"/>
+                                        </t>
+                                        <span t-field="o.cfdi_partner_id.street2" />
+                                        <span> C.P.</span><span t-field="o.cfdi_partner_id.zip" /><br/>
+                                        <span t-field="o.cfdi_partner_id.city" /> <span t-field="o.cfdi_partner_id.state_id.name" /> <span t-field="o.cfdi_partner_id.country_id.name" /><br/>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                        <t t-if="not o.sign">
+                             <div id="sat">
+                                <div class="head-incoterm"><b><span style="text-align:center;margin auto;">Receptor</span></b></div>
+                                <br/>
+                                <div style="width:100%;">
+                                    <div><b>Domicilio:</b></div>
+                                    <div style="width:100%;">
+
+                                        <t t-if="o.partner_id.type == 'invoice'">
+                                            <span t-field="o.partner_id.parent_id.name" /><br/>
+                                        </t>
+                                        <t t-if="o.partner_id.type == 'contact'">
+                                            <span t-field="o.partner_id.name" /><br/>
+                                        </t>
+                                        <span t-field="o.partner_id.street" > </span> <span t-field="o.partner_id.l10n_mx_street3"/>
+                                        <t t-if="o.partner_id.l10n_mx_street4">
+                                            Int. <span t-field="o.partner_id.l10n_mx_street4"/>
+                                        </t>
+                                        <span t-field="o.partner_id.street2" />
+                                        <span> C.P.</span><span t-field="o.partner_id.zip" /><br/>
+                                        <span t-field="o.partner_id.city" /> <span t-field="o.partner_id.state_id.name" /> <span t-field="o.partner_id.country_id.name" /><br/>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                        <div id="sat">
+                            <div class="head-incoterm"><b>Mercancías</b></div>
+                            <div class="head-incoterm" style="color: grey;">
+                                <div style="float:left; text-align: center; width:16%; background-color: #2E3034;color:#fff; padding-top: 2.75px; padding-bottom: 3px;"><b>No. Identificación</b></div>
+                                <div style="float:left; text-align: center; width:20%; background-color: #2E3034;color:#fff; padding-top: 2.75px; padding-bottom: 3px;"><b>F.Arancelaria</b></div>
+                                <div style="float:left; text-align: center; width:16%; background-color: #2E3034;color:#fff; padding-top: 2.75px; padding-bottom: 3px;"><b>Cantidad</b></div>
+                                <div style="float:left; text-align: center; width:16%; background-color: #2E3034;color:#fff; padding-top: 2.75px; padding-bottom: 3px;"><b>Unidad</b></div>
+                                <div style="float:left; text-align: center; width:16%; background-color: #2E3034;color:#fff; padding-top: 2.75px; padding-bottom: 3px;"><b>Valor unitario</b></div>
+                                <div style="float:left; text-align: center; width:16%; background-color: #2E3034;color:#fff;"><b>Valor en <span t-esc="o.currency_id.name"/></b></div>
+                            </div>
+                            <br/>
+                            <t t-foreach="o.get_invoice_line_products()" t-as="l">
+                                <br/>
+                                <div style="width:100%; font-size: 10px;">
+                                     <div style="float:left; text-align: center; width:16%;"><span class="txt_white">.</span><span t-esc="l[0]"/><span class="text_white">.</span></div>
+                                     <div style="float:left; text-align: left; width:20%;"><span class="txt_white">.</span><span t-esc="l[1]"/><span class="text_white">.</span></div>
+                                     <div style="float:left; text-align: center; width:16%;"><span class="txt_white">.</span><span t-esc="l[2]"/><span class="text_white">.</span></div>
+                                     <div style="float:left; text-align: center; width:16%;"><span class="txt_white">.</span><span t-esc="l[3]"/><span class="text_white">.</span></div>
+                                     <div style="float:left; text-align: center; width:16%;"><span class="txt_white">.</span><span t-esc="l[4]"/><span class="text_white">.</span></div>
+                                     <div style="float:left; text-align: center; width:16%;"><span class="txt_white">.</span><span t-esc="l[5]"/><span class="text_white">.</span></div>
+                                </div>
+                                <br/>
+                            </t>
+                        </div>
+                        <!-- <div id="sat">
+                            <div class="head-incoterm" style="width:50%; display:inline-block;float:right;text-align: left;">
+                                <span style="width:70%"><b>Impuestos trasladados del comprobante</b></span>
+                                <span style="width:30%; float:right; text-align:right;"><b>Importe</b></span>
+                            </div>
+                            <br/>
+                            <t t-foreach="get_taxes_info" t-as="l">
+                                <div style="width:50%; display:inline-block;float:right;text-align: center;">
+                                    <span style="width:40%;float:right;text-align:right;">$&#160;
+                                        <span t-esc="l[1]"/> <br/>
+                                    </span>
+                                    <span style="width:20%;float:right;text-align:left;"><span class="txt_white">.</span></span>
+                                    <span style="width:40%;float:right;text-align:left;">
+                                        <span t-esc="l[0]"/> <br/>
+                                    </span>
+                                </div>
+                            </t>
+                        </div> -->
+
+                    </t>
+                    <!-- fin CCE -->
+
+                    <!-- Carta Porte -->
+                    <t t-if="o.get_invoice_waybill()">
+                        <p style="page-break-before:always;">&#160;</p>
+                        <br/>
+                        <div class="head-waybill" style="text-align: center; width:95%; margin-left:20px; size:12; padding:2px; height:30px;">
+                            <b>Complemento de Carta Porte 3.1</b>
+                        </div>
+                        <div id="sat">
+                            <span style="width:40%;">
+                                    <span style="width:50%; float:left; text-align: left;"><b>Transporte internacional:&#160;</b><span t-field="o.international_transport"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Entrada o salida de mercancias:&#160;</b>
+                                        <t t-if="o.in_out_merchandise">
+                                            <span t-field="o.in_out_merchandise"/>
+                                        </t>
+                                        <t t-if="not o.in_out_merchandise">
+                                            <span class="txt_white">.</span>
+                                        </t>
+                                    </span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Transporte:&#160;</b><span t-field="o.cp_shipping_id.clave"/> - <span t-field="o.cp_shipping_id.name"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Peso bruto total de las mercancias:&#160;</b><span t-field="o.total_weight"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Unidad peso:&#160;</b><span t-field="o.unit_weight_id.clave"/> - <span t-field="o.unit_weight_id.name"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Ditancia recorrida:&#160;</b><span t-field="o.distance_travel"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Fecha y hora de salida:&#160;</b><span t-field="o.date_shipment"/></span>
+                                    <span style="width:50%; float:left; text-align: left;"><b>Fecha y hora de llegada:&#160;</b><span t-field="o.arrival_date"/></span>
+                            </span>
+                        </div>
+                        <br/>
+                        <div class="head-waybill" id="sat">
+                            <div style="float:left; text-align: center; width:50%; font-size:11px;font-weight:bold"><b>Origen</b></div>
+                            <div style="float:left; text-align: center; width:50%; font-size:11px;font-weight:bold">Destino</div>
+                        </div>
+                        <div id="data-sat" style="size:9;">
+                            <div style="float:left; text-align: left; width:50%;background-color: #FFF;">
+                                <b>Nombre:</b> <span t-field="o.sender_partner_id.name"/>
+                                <div>
+                                    <b>Domicilio:</b>
+                                </div>
+                                <div>
+                                    <t t-if="o.sender_partner_id.street">
+                                        Calle <span t-field="o.sender_partner_id.street"/>
+                                    </t>
+                                    Colonia <span t-field="o.sender_partner_id.street2"/>
+                                    <t t-if="o.sender_partner_id.l10n_mx_street3">
+                                        No. <span t-field="o.sender_partner_id.l10n_mx_street3"/>
+                                    </t>
+                                    C.P. <span t-field="o.sender_partner_id.zip"/>
+                                    <br/>
+                                    <span t-field="o.sender_partner_id.l10n_mx_city2"/>, <span t-field="o.sender_partner_id.city"/>, <br/>
+                                    <span t-field="o.sender_partner_id.state_id.name"/>, <span t-field="o.sender_partner_id.country_id.name"/><br/>
+                                </div>
+                            </div>
+                            <div style="float:left; text-align: left; width:50%;background-color: #FFF;">
+                                <b>Nombre:</b> <span t-field="o.addressee_partner_id.name"/>
+                                <div>
+                                    <b>Domicilio:</b>
+                                </div>
+                                <div>
+                                    <t t-if="o.addressee_partner_id.street">
+                                        Calle <span t-field="o.addressee_partner_id.street"/>
+                                    </t>
+                                    Colonia <span t-field="o.addressee_partner_id.street2"/>
+                                    <t t-if="o.addressee_partner_id.l10n_mx_street3">
+                                        No. <span t-field="o.addressee_partner_id.l10n_mx_street3"/>
+                                    </t>
+                                    C.P. <span t-field="o.addressee_partner_id.zip"/>
+                                    <br/>
+                                    <span t-field="o.addressee_partner_id.l10n_mx_city2"/>, <span t-field="o.addressee_partner_id.city"/>, <br/>
+                                    <span t-field="o.addressee_partner_id.state_id.name"/>, <span t-field="o.addressee_partner_id.country_id.name"/><br/>
+                                </div>
+                            </div>
+                        </div>
+                        <t t-if ="o.use_itsmo or o.customs_regime_id">
+                            <br/>
+                            <div class="head-waybill" id="sat">
+                                <t t-if ="o.use_itsmo">
+                                    <div style="float:left; text-align: center; width:50%; font-size:11px;font-weight:bold"><b>ISTMO</b></div>
+                                </t>
+                                <t t-if ="o.customs_regime_id">
+                                    <div style="float:left; text-align: center; width:50%; font-size:11px;font-weight:bold">Regimen Aduanero</div>
+                                </t>
+                            </div>
+                            <div id="data-sat" style="size:9;">
+                                <t t-if ="o.use_itsmo">
+                                    <div style="float:left; text-align: left; width:50%;background-color: #FFF;">
+                                        <b>Polo Origen:</b> <span t-field="o.itsmo_polo_origin_id.name"/><br/>
+                                        <b>Polo Destino:</b> <span t-field="o.itsmo_polo_dest_id.name"/>
+                                    </div>
+                                </t>
+                                <t t-if ="o.customs_regime_id">
+                                    <div style="float:left; text-align: left; width:50%;background-color: #FFF;">
+                                        <span t-field="o.customs_regime_id.clave"/> - <span t-field="o.customs_regime_id.name"/>
+                                    </div>
+                                </t>
+                            </div>
+                        </t>
+                        <div id="sat">
+                            <div class="head-waybill" style="text-align: center; width:100%; size:12;">
+                                <b>Mercancías</b>
+                            </div>
+                        </div>
+                        <div id="sat">
+                            <div class="head-waybill" style="width:100%;">
+                                <div style="float:left; text-align: center; width:16%;"><b>Clave de producto</b></div>
+                                <div style="float:left; text-align: center; width:20%;"><b>Descripcion</b></div>
+                                <div style="float:left; text-align: center; width:16%;"><b>Cantidad</b></div>
+                                <div style="float:left; text-align: center; width:16%;"><b>Unidad</b></div>
+                                <div style="float:left; text-align: center; width:16%;"><b>Peso en Kg</b></div>
+                                <div style="float:left; text-align: center; width:16%;"><b>Valor</b></div>
+                            </div>
+                            <br/>
+                            <t t-foreach="o.product_shipped_ids" t-as="l">
+                                <div class="line_inv" >
+                                    <div style="float:left; text-align: left; width:16%;">
+                                        <span t-field="l.clave_prod_serv_id.name"/> - <span t-field="l.clave_prod_serv_id.description"/> 
+                                    </div>
+                                    <div style="float:left; text-align: left; width:20%;">
+                                        <span t-field="l.product_id.name"/>
+                                        <br/>
+                                        <span style="font-size:7px"><b>Material Peligroso:</b>
+                                            <t t-if="l.dangerous_material_id">
+                                                <span t-field="l.dangerous_material_id.name"/>
+                                            </t>
+                                            <t t-if="not l.dangerous_material_id">
+                                                No
+                                            </t>
+                                        </span>
+                                        <t t-if="l.dimensions">
+                                            <br/>
+                                            <span style="font-size:7px"><b>Dimensiones:</b><span t-field="l.dimensions"/></span>
+                                        </t>
+                                        <t t-if="l.num_custom">
+                                            <br/>
+                                            <span style="font-size:7px"><b>Pedimento:</b><span t-field="l.num_custom"/></span>
+                                            <t t-if="l.custom_doc_id">
+                                                <span style="font-size:7px"><b>Documento Aduanero:</b><span t-field="l.custom_doc_id.name"/></span>
+                                            </t>
+                                        </t>
+                                    </div>
+                                    <div style="float:left; text-align: center; width:16%;"><span t-field="l.product_qty"/></div>
+                                    <div style="float:left; text-align: center; width:16%;"><span t-field="l.clave_prod_uom_id.clave"/> - <span t-field="l.clave_prod_uom_id.name"/></div>
+                                    <div style="float:left; text-align: center; width:16%;"><span t-field="l.weight"/></div>
+                                    <div style="float:left; text-align: center; width:16%;"><span t-field="l.amount"/></div>
+                                </div>
+                            </t>
+                        </div>
+                        <br/>
+                        <span class="txt_white">.</span>
+                        <br/>
+                        <div id="sat">
+                            <div class="head-waybill" style="text-align: center; width:100%; size:12;">
+                                <b>Autotransporte Federal</b>
+                            </div>
+                        </div>
+                        <div id="sat">
+                            <div class="head-waybill" style="text-align: center; width:100%;">
+                                <b>Aseguradora</b>
+                            </div>
+                            <div class="head-waybill" style="margin-top: 5px;">
+                                <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold">Nombre de la aseguradora</div>
+                                <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold">Número de poliza de seguro</div>
+                                <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold">Permiso SCT</div>
+                                <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold;">Número de permiso SCT</div>
+                            </div>
+                            <div style="float:left; text-align: center; width:25%;"><span t-field="o.insurer_name"/></div>
+                            <div style="float:left; text-align: center; width:25%;"><span t-field="o.num_insurance_policy"/></div>
+                            <div style="float:left; text-align: center; width:25%;"><span t-field="o.license_sct_id.clave"/> - <span t-field="o.license_sct_id.name"/></div>
+                            <div style="float:left; text-align: center; width:25%;font-size:11px;"><span t-field="o.num_license_sct"/></div>
+                        </div>
+
+                        <br/>
+                        <span class="txt_white">.</span>
+                        <br/>
+                        <div id="sat" class="head-waybill_car">
+                            <div style="text-align: center; width:100%;">
+                                <b>Vehículo</b>
+                            </div>
+                            <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold">Especificaciones del vehículo</div>
+                            <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold">Año del vehículo</div>
+                            <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold">Número de placa</div>
+                            <div style="float:left; text-align: center; width:25%; font-size:11px;font-weight:bold">Peso bruto vehicular</div>
+                        </div>
+                        <div id="data-sat" style="size:9;">
+                            <div style="float:left; text-align: center; width:25%;background-color: #FFF;"><span t-field="o.cp_motor_carrier_id.clave"/><span>-</span><span t-field="o.cp_motor_carrier_id.name"/></div>
+                            <div style="float:left; text-align: center; width:25%;background-color: #FFF;"><span t-field="o.car_version"/></div>
+                            <div style="float:left; text-align: center; width:25%;background-color: #FFF;"><span t-field="o.car_registration"/></div>
+                            <div style="float:left; text-align: center; width:25%;background-color: #FFF;"><span t-field="o.gross_vehicle_weight"/></div>
+                        </div>
+                        <t t-if="o.trailer_id or o.second_trailer_id">
+                            <t t-if="o.trailer_id">
+                                <div id="sat">
+                                    <div class="head-waybill" style="text-align: center; width:100%;">
+                                        <b>Trailer</b>
+                                    </div>
+                                    <div style="float:left; text-align: center; width:50%; background-color: #F5F5F5;font-size:11px;font-weight:bold">Trailer</div>
+                                    <div style="float:left; text-align: center; width:50%; background-color: #F5F5F5;font-size:11px;font-weight:bold">Placa</div>
+                                </div>
+                                <div id="data-sat" style="size:9;">
+                                    <div style="float:left; text-align: center; width:50%;background-color: #FFF;"><span t-field="o.trailer_id.clave"/><span>-</span><span t-field="o.trailer_id.name"/></div>
+                                    <div style="float:left; text-align: center; width:50%;background-color: #FFF;"><span t-field="o.trailer_registration"/></div>
+                                </div>
+                            </t>
+                            <t t-if="o.second_trailer_id">
+                                <div id="sat" style="margin: 10px;">
+                                    <div class="head-waybill" style="text-align: center; width:100%;">
+                                        <b>Trailer 2</b>
+                                    </div>
+                                    <div style="float:left; text-align: center; width:50%; background-color: #F5F5F5;font-size:11px;font-weight:bold">Trailer</div>
+                                    <div style="float:left; text-align: center; width:50%; background-color: #F5F5F5;font-size:11px;font-weight:bold">Placa</div>
+                                </div>
+                                <div id="data-sat" style="size:9;">
+                                    <div style="float:left; text-align: center; width:50%;background-color: #FFF;"><span t-field="o.second_trailer_id.clave"/><span>-</span><span t-field="o.second_trailer_id.name"/></div>
+                                    <div style="float:left; text-align: center; width:50%;background-color: #FFF;"><span t-field="o.second_trailer_registration"/></div>
+                                </div>
+                            </t>
+                        </t>
+                        <br/>
+                        <span class="txt_white">.</span>
+                        <br/>
+                        <div id="sat">
+                            <div class="head-waybill" style="text-align: center; width:100%; size:12;">
+                                <b>Figura Transporte</b>
+                            </div>
+                        </div>
+                       
+                        <div id="sat" class="head-waybill_car">
+                            <div style="text-align: center; width:100%;">
+                                <b>Operador</b>
+                            </div>
+                            <div style="float:left; text-align: center; width:33.33%; font-size:11px;font-weight:bold">Tipo Figura</div>
+                            <div style="float:left; text-align: center; width:33.33%; font-size:11px;font-weight:bold">Nombre</div>
+                            <div style="float:left; text-align: center; width:33.33%; font-size:11px;font-weight:bold">Número de licencia</div>
+                        </div>
+                        <div id="data-sat" style="size:9;">
+                            <div style="float:left; text-align: center; width:33%;background-color: #FFF;">01 - Operador</div>
+                            <div style="float:left; text-align: center; width:33%;background-color: #FFF;"><span t-field="o.driver_partner_id.name"/></div>
+                            <div style="float:left; text-align: center; width:33%;background-color: #FFF;"><span t-field="o.driver_license"/></div>
+                        </div>
+                        <!-- QR y UUID 3.0 -->
+                        <div id="sellos" style="font-size:10px max-height: 20px; color:#525453;">
+                            <!-- Separador -->
+                            <div style="width:100%; height:5px; border-top: 1px outset grey;"/>
+                            <!-- Codigo QR -->
+                            <div style="float:left; width:15%;">
+                                <img t-attf-src="data:image/*;base64,{{o.create_waybill_qrcode()}}" style="width: 100%;"/>
+                            </div>
+                            <!-- Info -->
+                            <div style="float:left; width:85%; font-size:9px;" >
+                                <div id="top-info" style="float:left; width:100%; padding-right:5px; padding-left:5px;">
+                                    <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">
+                                        IdCCP
+                                    </div>
+                                    <span style="padding-top:5px; font-weight:bold; color:black;" t-field="o.idccp"/><br/>
+                                    <div style="float:left; text-align: left; width:100%; background-color: #dcdde1; border-radius: 4px; padding:2px; padding-left:5px; margin-bottom:2px; margin-top:2px;">
+                                        Versión
+                                    </div>
+                                    <span style="margin:2px;">Impresión de carta porte 3.1</span><br/>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                    <!-- Fin Carta Porte -->
+
+                </div>
+                <!-- page -->
+            </t>
+            <!-- external_layout -->
+        </template>
+
+        <template id="report_invoice_pdf_doc">
+            <t t-call="web.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <t t-call="exdoo_l10n_mx.invoice_pdf" t-lang="o.partner_id.lang"/>
+                </t>
+            </t>
+        </template>
+        
+    </data>
+</odoo>

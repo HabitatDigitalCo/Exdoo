@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<openerp>
+    <data>
+        <record  model="ir.ui.view" id="view_account_payment_advanced_33_form_inh">
+            <field name="name">view.account.payment.advanced.33.form.inh</field>
+            <field name="model">account.payment</field>
+            <field name="inherit_id" ref="account.view_account_payment_form"/>
+            <field name="arch" type="xml">
+                <button name="action_draft" position="after">
+                    <button name="create_xml" type="object" string="Crear XML" class="oe_highlight" invisible="state in ('draft', 'cancel') or sign == True or payment_type != 'inbound' or sign_33 == False or partner_type != 'customer'"/>
+                    <button name="action_payment_sent" type="object" string="Enviar Correo" class="oe_highlight" invisible="sign == False or state in ('draft', 'cancel')"/>
+                    <button name="action_cancel_payment" class="oe_highlight" invisible="state in ('canceled', 'draft')" string="Cancelar" type="object" groups="exdoo_l10n_mx.cancel_payment_groups"/>
+                </button>
+                <xpath expr="//field[@name='date']" position="after">
+                    <field name="payment_datetime" required="1" readonly="state != 'draft'"/>
+                </xpath>
+                <xpath expr="//field[@name='journal_id']" position="attributes">
+                    <attribute name="string">Cuenta de Pago</attribute>
+                </xpath>
+                <xpath expr="//field[@name='date']" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </xpath>
+                <button name="action_draft" position="attributes">
+                    <attribute name="invisible">sign == True or state in ('draft')</attribute>
+                </button>
+                <!-- <xpath expr="//button[@name='button_journal_entries']" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </xpath> -->
+                <xpath expr="//field[@name='journal_id']" position="after">
+                    <field name="factoring_id"
+                        invisible="payment_type not in ('inbound') and partner_type in ('customer')"
+                        readonly="sign == True"
+                        options="{'no_open': True, 'no_create': True}"
+                        domain="[('id','!=',partner_id)]" groups="exdoo_l10n_mx.group_factoring_id_cfdi"/>
+                        <!-- attrs="{'invisible': [('payment_type', 'not in', ['inbound']), ('partner_type', 'in', ['customer'])], 'readonly': [('sign','=',True)]}"-->
+                    <field name="reason_cancel_uuid" invisible="sign == False" readonly="state != 'paid'"/>
+                    <field name="inv_cancel_rel_id" invisible="reason_cancel_uuid != '01'" readonly="state != 'posted'" options="{'no_open': True, 'no_create': True}"/>
+                    <field name="uuid_cancel_rel" required="reason_cancel_uuid == '01'" invisible="reason_cancel_uuid != '01'" readonly="state != 'posted'"/>
+                </xpath>
+                <xpath expr="//field[@name='partner_bank_id']" position="attributes">
+                    <!-- <attribute name="attrs">{'invisible':[('bank','=', False)], 'required': [('required_bank_account','=',True),('partner_type','=','customer')]}</attribute> -->
+                    <attribute name="invisible">bank == False</attribute>
+                    <attribute name="required">required_bank_account == True and partner_type == 'customer'</attribute>
+                </xpath>
+                <xpath expr="//sheet/group" position="after">
+                    <newline/><newline/>
+                    <notebook invisible="context.get('active_model') == 'account.move'">
+                        <!-- <page string="Polizas" name='move_payment'>
+                            <group string="Polizas">
+                                <field name="move_cash_basis_ids" nolabel="1"/>
+                            </group>
+                        </page> -->
+                        <page string="polizas pagadas" name='move_cfdi' invisible="1">
+                            <group string="polizas pagados">
+                                <field name="moves_reconcile_cfdi_ids" nolabel="1"/>
+                            </group>
+                        </page>
+                        <page string="Datos del CFDI" name="cfdi_data_page" invisible="sign_33 == False">
+                            <group>
+                                <group string="Datos del CFDI" name="cfdi_group_data">
+                                    <field name="round_tax_cfdi" invisible="sign_33 == False" readonly="sign == True" groups="exdoo_l10n_mx.group_round_tax_cfdi"/>
+                                    <field name="forma_pago_id"/>
+                                    <field name="bank" invisible="1"/>
+                                    <field name="required_bank_account" invisible="1"/>
+                                    <field name="sign_33" readonly="1" invisible="1"/>
+                                    <field name="sign" readonly="True" invisible="sign_33 == False"/>
+                                    <field name="exdoo_payment_xml_attachment_id" readonly="1" invisible="sign_33 == False"/>
+                                    <field name ='cfdi_fecha_cancelacion' invisible="1"/>
+                                    
+                                </group>
+                                <group>
+                                    <separator/>
+                                    <field name="cfdi_folio_fiscal" readonly="1"/>
+                                    <button name="create_xml" type="object" string="Obtener XML" class="oe_highlight" invisible="state in ('draft', 'cancel') or sign == True or payment_type != 'inbound' or sign_33 == False or partner_type != 'customer'" context="{'only_xml': True}"/>
+                                    <field name="status_cfdi" readonly="1"/>
+                                    <button name="action_status_xml" type="object" string="Consultar" invisible="sign == False" groups="base.group_user"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Notas" name="notes_payment">
+                            <group>
+                                <field name="notes" nolabel="1"/>
+                            </group>
+                        </page>
+                        <page string="Facturas" name="account_account_name">
+                            <!-- Facturas de cliente -->
+                            <div invisible="reconciled_invoice_ids == []">
+                                <field name="reconciled_invoice_ids">
+                                    <list editable="bottom">
+                                        <field name="made_sequence_gap" column_invisible="True"/>
+                                        <field name="name" decoration-bf="1" decoration-danger="made_sequence_gap and state == 'posted'"/>
+                                        <field name="invoice_partner_display_name" column_invisible="context.get('default_move_type') not in ('in_invoice', 'in_refund', 'in_receipt')" groups="base.group_user" string="Vendor"/>
+                                        <field name="invoice_partner_display_name" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" groups="base.group_user" string="Customer"/>
+                                        <field name="invoice_date" optional="show" column_invisible="context.get('default_move_type') not in ('in_invoice', 'in_refund', 'in_receipt')" readonly="state != 'draft'" string="Bill Date" decoration-warning="abnormal_date_warning"/>
+                                        <field name="invoice_date" optional="show" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" readonly="state != 'draft'" string="Invoice Date" decoration-warning="abnormal_date_warning"/>
+                                        <field name="date" optional="hide" string="Accounting Date" readonly="state in ['cancel', 'posted']"/>
+                                        <field name="invoice_date_due" widget="remaining_days" optional="show" invisible="payment_state in ('paid', 'in_payment', 'reversed') or state == 'cancel'"/>
+                                        <field name="invoice_origin" optional="hide" string="Source Document"/>
+                                        <field name="payment_reference" optional="hide" column_invisible="context.get('default_move_type') in ('out_invoice', 'out_refund', 'out_receipt')"/>
+                                        <field name="ref" optional="hide"/>
+                                        <field name="invoice_user_id" optional="hide" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" string="Salesperson" widget="many2one_avatar_user"/>
+                                        <field name="activity_ids" widget="list_activity" optional="hide"/>
+                                        <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}" optional="hide"/>
+                                        <field name="company_id" groups="!base.group_multi_company" column_invisible="True"/>
+                                        <field name="amount_untaxed_in_currency_signed" string="Tax Excluded" sum="Total" optional="show"/>
+                                        <field name="amount_tax_signed" string="Tax" sum="Total" optional="hide"/>
+                                        <field name="amount_total_in_currency_signed" string="Total" sum="Total" optional="show" decoration-bf="1" decoration-warning="abnormal_amount_warning" groups="base.group_multi_currency"/>
+                                        <field name="amount_total_in_currency_signed" string="Total" sum="Total" optional="hide" decoration-bf="1" decoration-warning="abnormal_amount_warning" groups="!base.group_multi_currency"/>
+                                        <field name="amount_residual_signed" string="Amount Due" sum="Amount Due" optional="hide"/>
+                                        <field name="currency_id" optional="hide" readonly="state in ['cancel', 'posted']"/>
+                                        <field name="company_currency_id" column_invisible="True"/>
+                                        <field name="checked" optional="hide" widget="boolean_toggle"/>
+                                        <field name="status_in_payment" string="Status" widget="badge" decoration-danger="payment_state == 'not_paid' and invoice_date_due &lt; context_today().strftime('%Y-%m-%d')" decoration-warning="payment_state in ('partial', 'in_payment')" decoration-success="payment_state in ('paid', 'reversed')" invisible="payment_state == 'invoicing_legacy' or move_type == 'entry'" optional="show"/>
+                                        <field name="move_sent_values" string="Sent" widget="badge" decoration-success="move_sent_values == 'sent'" decoration-danger="move_sent_values == 'not_sent'" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" optional="hide"/>
+                                        <field name="move_type" column_invisible="context.get('default_move_type', True)"/>
+                                        <field name="abnormal_amount_warning" column_invisible="1"/>
+                                        <field name="abnormal_date_warning" column_invisible="1"/>
+                                    </list>
+                                </field>
+                            </div>
+                            <!-- Facturas de proveedor -->
+                            <div invisible="reconciled_bill_ids == []">
+                                <field name="reconciled_bill_ids">
+                                    <list editable="bottom">
+                                        <field name="made_sequence_gap" column_invisible="True"/>
+                                        <field name="name" decoration-bf="1" decoration-danger="made_sequence_gap and state == 'posted'"/>
+                                        <field name="invoice_partner_display_name" column_invisible="context.get('default_move_type') not in ('in_invoice', 'in_refund', 'in_receipt')" groups="base.group_user" string="Vendor"/>
+                                        <field name="invoice_partner_display_name" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" groups="base.group_user" string="Customer"/>
+                                        <field name="invoice_date" optional="show" column_invisible="context.get('default_move_type') not in ('in_invoice', 'in_refund', 'in_receipt')" readonly="state != 'draft'" string="Bill Date" decoration-warning="abnormal_date_warning"/>
+                                        <field name="invoice_date" optional="show" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" readonly="state != 'draft'" string="Invoice Date" decoration-warning="abnormal_date_warning"/>
+                                        <field name="date" optional="hide" string="Accounting Date" readonly="state in ['cancel', 'posted']"/>
+                                        <field name="invoice_date_due" widget="remaining_days" optional="show" invisible="payment_state in ('paid', 'in_payment', 'reversed') or state == 'cancel'"/>
+                                        <field name="invoice_origin" optional="hide" string="Source Document"/>
+                                        <field name="payment_reference" optional="hide" column_invisible="context.get('default_move_type') in ('out_invoice', 'out_refund', 'out_receipt')"/>
+                                        <field name="ref" optional="hide"/>
+                                        <field name="invoice_user_id" optional="hide" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" string="Salesperson" widget="many2one_avatar_user"/>
+                                        <field name="activity_ids" widget="list_activity" optional="hide"/>
+                                        <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}" optional="hide"/>
+                                        <field name="company_id" groups="!base.group_multi_company" column_invisible="True"/>
+                                        <field name="amount_untaxed_in_currency_signed" string="Tax Excluded" sum="Total" optional="show"/>
+                                        <field name="amount_tax_signed" string="Tax" sum="Total" optional="hide"/>
+                                        <field name="amount_total_in_currency_signed" string="Total" sum="Total" optional="show" decoration-bf="1" decoration-warning="abnormal_amount_warning" groups="base.group_multi_currency"/>
+                                        <field name="amount_total_in_currency_signed" string="Total" sum="Total" optional="hide" decoration-bf="1" decoration-warning="abnormal_amount_warning" groups="!base.group_multi_currency"/>
+                                        <field name="amount_residual_signed" string="Amount Due" sum="Amount Due" optional="hide"/>
+                                        <field name="currency_id" optional="hide" readonly="state in ['cancel', 'posted']"/>
+                                        <field name="company_currency_id" column_invisible="True"/>
+                                        <field name="checked" optional="hide" widget="boolean_toggle"/>
+                                        <field name="status_in_payment" string="Status" widget="badge" decoration-danger="payment_state == 'not_paid' and invoice_date_due &lt; context_today().strftime('%Y-%m-%d')" decoration-warning="payment_state in ('partial', 'in_payment')" decoration-success="payment_state in ('paid', 'reversed')" invisible="payment_state == 'invoicing_legacy' or move_type == 'entry'" optional="show"/>
+                                        <field name="move_sent_values" string="Sent" widget="badge" decoration-success="move_sent_values == 'sent'" decoration-danger="move_sent_values == 'not_sent'" column_invisible="context.get('default_move_type') not in ('out_invoice', 'out_refund', 'out_receipt')" optional="hide"/>
+                                        <field name="move_type" column_invisible="context.get('default_move_type', True)"/>
+                                        <field name="abnormal_amount_warning" column_invisible="1"/>
+                                        <field name="abnormal_date_warning" column_invisible="1"/>
+                                    </list>
+                                </field>
+                            </div>
+                        </page>
+                    </notebook>
+                </xpath>
+            </field>
+        </record>
+
+        <record  model="ir.ui.view" id="view_account_payment_register_form_inh">
+            <field name="name">view.account.payment.register.form.inh</field>
+            <field name="model">account.payment.register</field>
+            <field name="inherit_id" ref="account.view_account_payment_register_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='journal_id']" position="after">
+                    <field name="factoring_id"
+                        invisible="payment_type not in ('inbound') and partner_type in ('customer')"
+                        options="{'no_open': True, 'no_create': True}"
+                        domain="[('id','!=',partner_id)]" groups="exdoo_l10n_mx.group_factoring_id_cfdi"/>
+                    <field name="forma_pago_id" required="1"/>
+                    <field name="bank" invisible="1"/>
+                    <field name="required_bank_account" invisible="1"/>
+                </xpath>
+                <xpath expr="//field[@name='partner_bank_id']" position="attributes">
+                    <attribute name="invisible">bank == False</attribute>
+                    <attribute name="required">required_bank_account == True and partner_type == 'customer'</attribute>
+                </xpath>
+                <xpath expr="//field[@name='journal_id']" position="attributes">
+                    <attribute name="string">Cuenta de Pago</attribute>
+                </xpath>
+                 <xpath expr="//field[@name='payment_date']" position="after">
+                    <field name="payment_datetime" required="1"/>
+                </xpath>
+                <xpath expr="//field[@name='payment_date']" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</openerp>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="wizard_control_folios_form" model="ir.ui.view">
+            <field name="name">control.folios.wizard.form</field>
+            <field name="model">control.folios.wizard</field>
+            <field name="type">form</field>
+            <field name="arch" type="xml">
+                <form string="Folios" >
+
+                        <field name="line_ids" nolabel="1">
+                            <list editable="bottom" create='false' delete='false'>
+                                <field name="company_id" options="{'no_open':True,'no_create':True}" readonly="1"/>
+                                <field name="vat" readonly="1"/>
+                                <field name="date_done" readonly="1"/>
+                                <field name="qty" readonly="1"/>
+                                <field name="qty_consumed" readonly="1"/>
+                                <field name="qty_available" readonly="1"/>
+                            </list>
+                        </field>
+                    <newline/>
+                    <footer>
+                        <button special="cancel" string="Cerrar" class="oe_link"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+        
+    </data>
+</odoo>

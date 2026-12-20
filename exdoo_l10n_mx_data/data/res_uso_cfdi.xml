@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="G01" model="res.uso.cfdi">
+            <field name="name">G01</field>
+            <field name="description">Adquisición de mercancias</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="G02" model="res.uso.cfdi">
+            <field name="name">G02</field>
+            <field name="description">Devoluciones descuentos o bonificaciones"</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+        
+        <record id="G03" model="res.uso.cfdi">
+            <field name="name">G03</field>
+            <field name="description">Gastos en general</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I01" model="res.uso.cfdi">
+            <field name="name">I01</field>
+            <field name="description">Construcciones</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I02" model="res.uso.cfdi">
+            <field name="name">I02</field>
+            <field name="description">Mobilario y equipo de oficina por inversiones</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I03" model="res.uso.cfdi">
+            <field name="name">I03</field>
+            <field name="description">Equipo de transporte</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I04" model="res.uso.cfdi">
+            <field name="name">I04</field>
+            <field name="description">Equipo de computo y accesorios</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I05" model="res.uso.cfdi">
+            <field name="name">I05</field>
+            <field name="description">Dados-troqueles-moldes-matrices y herramental</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I06" model="res.uso.cfdi">
+            <field name="name">I06</field>
+            <field name="description">Comunicaciones telefónicas</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I07" model="res.uso.cfdi">
+            <field name="name">I07</field>
+            <field name="description">Comunicaciones satelitales</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="I08" model="res.uso.cfdi">
+            <field name="name">I08</field>
+            <field name="description">Otra maquinaria y equipo</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="D01" model="res.uso.cfdi">
+            <field name="name">D01</field>
+            <field name="description">Honorarios médicos-dentales y gastos hospitalarios.</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D02" model="res.uso.cfdi">
+            <field name="name">D02</field>
+            <field name="description">Gastos médicos por incapacidad o discapacidad</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D03" model="res.uso.cfdi">
+            <field name="name">D03</field>
+            <field name="description">Gastos funerales.</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D04" model="res.uso.cfdi">
+            <field name="name">D04</field>
+            <field name="description">Donativos.</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D05" model="res.uso.cfdi">
+            <field name="name">D05</field>
+            <field name="description">Intereses reales efectivamente pagados por créditos hipotecarios (casa habitación).</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D06" model="res.uso.cfdi">
+            <field name="name">D06</field>
+            <field name="description">Aportaciones voluntarias al SAR.</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D07" model="res.uso.cfdi">
+            <field name="name">D07</field>
+            <field name="description">Primas por seguros de gastos médicos.</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D08" model="res.uso.cfdi">
+            <field name="name">D08</field>
+            <field name="description">Gastos de transportación escolar obligatoria.</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D09" model="res.uso.cfdi">
+            <field name="name">D09</field>
+            <field name="description">Depósitos en cuentas para el ahorro primas que tengan como base planes de pensiones.</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="D10" model="res.uso.cfdi">
+            <field name="name">D10</field>
+            <field name="description">Pagos por servicios educativos (colegiaturas)</field>
+            <field name="fisica">1</field>
+            <field name="moral">0</field>
+            <field name="date">2017-01-01</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625'))]"/>
+        </record>
+
+        <record id="P01" model="res.uso.cfdi">
+            <field name="name">P01</field>
+            <field name="description">Por definir</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-03-31</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.610')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.616')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+
+        <record id="S01" model="res.uso.cfdi">
+            <field name="name">S01</field>
+            <field name="description">Sin efectos fiscales</field>
+            <field name="fisica">1</field>
+            <field name="moral">1</field>
+            <field name="date">2017-03-31</field>
+            <field name="reg_fiscal_ids" eval="[(4, ref('exdoo_l10n_mx_data.601')), (4, ref('exdoo_l10n_mx_data.603')), (4, ref('exdoo_l10n_mx_data.605')), (4, ref('exdoo_l10n_mx_data.606')), (4, ref('exdoo_l10n_mx_data.608')), (4, ref('exdoo_l10n_mx_data.610')), (4, ref('exdoo_l10n_mx_data.611')), (4, ref('exdoo_l10n_mx_data.612')), (4, ref('exdoo_l10n_mx_data.614')), (4, ref('exdoo_l10n_mx_data.616')), (4, ref('exdoo_l10n_mx_data.620')), (4, ref('exdoo_l10n_mx_data.621')), (4, ref('exdoo_l10n_mx_data.622')), (4, ref('exdoo_l10n_mx_data.623')), (4, ref('exdoo_l10n_mx_data.624')), (4, ref('exdoo_l10n_mx_data.607')), (4, ref('exdoo_l10n_mx_data.615')), (4, ref('exdoo_l10n_mx_data.625')), (4, ref('exdoo_l10n_mx_data.626'))]"/>
+        </record>
+    
+    </data>
+</odoo>
